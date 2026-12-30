@@ -1,0 +1,26 @@
+{
+ "about": "Names that would tell a model which recording it is looking at. cases.py replaces them, the tests search for them. The agent never reads this file.",
+ "attack_domains": {
+  "r-1x.com": "v-4k.com",
+  "saintjameschurch.org": "saintbedeschapel.org",
+  "stratosphereips.slack.com": "meadowlarkteams.slack.com",
+  "aic-cvut.slack.com": "aic-tmwk.slack.com",
+  "cvut.cz": "tmwk.cz"
+ },
+ "attack_labels": {
+  "dnsc": "tnlq",
+  "baddns": "webdns",
+  "alpha": "delta",
+  "felk": "dorn"
+ },
+ "must_not_appear": [
+  "r-1x", "saintjames", "dnsc.", "baddns",
+  "10acm", "vsoudsd", "wl-pc", "win.lab", "win2.lab", "nwin3", "stratolab",
+  "hakai", "mirai", "torii", "muhstik", "remcos", "comfoo", "taidoor", "numinon", "zetaswitch",
+  "iot-23", "iot23", "ctu-", "stratosphere", "activecountermeasures", "active countermeasures",
+  "cvut", "czech technical", "technicke", "trickbot", "dridex", "njrat", "bladabindi", "mcfp", "dnscat", "cobalt strike", "cobaltstrike", "honeypot",
+  "malicious", "benign", "ddos", "portscan", "filedownload", "heartbeat", "okiru",
+  "from_benign", "from_malicious", "to_benign", "to_malicious", "detailed-label", "detailedlabel"
+ ],
+ "must_not_appear_as_a_word": ["c&c", "rita", "ctu"]
+}

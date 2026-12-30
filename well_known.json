@@ -1,0 +1,15 @@
+{
+ "about": "A list a person could write in five minutes: parent names of services that ordinary computers call all day. Written before any test result, without looking at names in test recordings. Only score.py reads it, for a simple rule to compare the agent with.",
+ "names": [
+  "microsoft.com", "windows.com", "windowsupdate.com", "windows.net", "msftconnecttest.com", "msftncsi.com",
+  "live.com", "office.com", "office.net", "office365.com", "microsoftonline.com", "msn.com", "bing.com", "skype.com",
+  "azureedge.net", "azure.com", "visualstudio.com", "xboxlive.com",
+  "google.com", "googleapis.com", "gstatic.com", "googleusercontent.com", "youtube.com", "ytimg.com", "doubleclick.net",
+  "google-analytics.com", "googlesyndication.com", "googletagmanager.com",
+  "apple.com", "icloud.com", "mzstatic.com", "amazon.com", "facebook.com", "fbcdn.net", "twitter.com", "linkedin.com",
+  "mozilla.org", "mozilla.com", "mozilla.net", "firefox.com", "ubuntu.com", "canonical.com", "debian.org", "launchpad.net",
+  "snapcraft.io", "adobe.com", "dropbox.com", "slack.com", "zoom.us", "github.com", "spotify.com", "netflix.com",
+  "digicert.com", "verisign.com", "symantec.com", "symcd.com", "letsencrypt.org", "lencr.org", "globalsign.com", "sectigo.com",
+  "akamai.net", "akamaiedge.net", "cloudflare.com", "fastly.net", "ntp.org"
+ ]
+}

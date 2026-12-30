@@ -1,0 +1,30 @@
+{
+ "split": "second",
+ "models": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "effort": {
+  "claude-opus-5-6": "medium",
+  "claude-sonnet-5-6": "medium",
+  "claude-haiku-5-5": null
+ },
+ "repeats": {
+  "claude-opus-5-6": 3,
+  "claude-sonnet-5-6": 1,
+  "claude-haiku-5-5": 1
+ },
+ "max_dollars": 65.0,
+ "workers": 24,
+ "tricks": {
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "repeats": 1,
+  "only": [
+   "real"
+  ],
+  "max_dollars": 25.0
+ }
+}

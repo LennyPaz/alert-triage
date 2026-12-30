@@ -1,0 +1,689 @@
+{
+ "recordings": {
+  "iot23-8-1-hakai": {
+   "split": "tune",
+   "what": "real malware",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "iot23-34-1-mirai": {
+   "split": "tune",
+   "what": "real malware",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "iot23-20-1-torii": {
+   "split": "tune",
+   "what": "real malware",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "iot23-44-1-mirai": {
+   "split": "tune",
+   "what": "real malware",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "ac-comfoo": {
+   "split": "tune",
+   "what": "lab replication",
+   "license": "Active Countermeasures 'Malware of the Day', free download, no license stated (all rights reserved)"
+  },
+  "iot23-honeypot-4-1-hue": {
+   "split": "tune",
+   "what": "normal",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "sme11-ubuntu-0225": {
+   "split": "tune",
+   "what": "normal",
+   "license": "CTU-SME-11 (Stratosphere Lab), CC BY 4.0"
+  },
+  "sme11-ubuntu-0220": {
+   "split": "tune",
+   "what": "normal",
+   "license": "CTU-SME-11 (Stratosphere Lab), CC BY 4.0"
+  },
+  "iot23-21-1-torii": {
+   "split": "test",
+   "what": "real malware",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "iot23-3-1-muhstik": {
+   "split": "test",
+   "what": "real malware",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "iot23-42-1-trojan": {
+   "split": "test",
+   "what": "real malware",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "sme11-remcos": {
+   "split": "test",
+   "what": "real malware",
+   "license": "CTU-SME-11 (Stratosphere Lab), CC BY 4.0"
+  },
+  "ac-taidoor": {
+   "split": "test",
+   "what": "lab replication",
+   "license": "Active Countermeasures 'Malware of the Day', free download, no license stated (all rights reserved)"
+  },
+  "ac-numinon": {
+   "split": "test",
+   "what": "lab replication",
+   "license": "Active Countermeasures 'Malware of the Day', free download, no license stated (all rights reserved)"
+  },
+  "ac-zetaswitch": {
+   "split": "test",
+   "what": "lab replication",
+   "license": "Active Countermeasures 'Malware of the Day', free download, no license stated (all rights reserved)"
+  },
+  "rita-sample": {
+   "split": "test",
+   "what": "lab simulation",
+   "license": "RITA test data, GPL-3.0 repository"
+  },
+  "iot23-honeypot-5-1-echo": {
+   "split": "test",
+   "what": "normal",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "iot23-honeypot-7-1-somfy": {
+   "split": "test",
+   "what": "normal",
+   "license": "IoT-23 (Stratosphere Lab, CTU Prague), CC BY 4.0"
+  },
+  "sme11-win7ad": {
+   "split": "test",
+   "what": "normal",
+   "license": "CTU-SME-11 (Stratosphere Lab), CC BY 4.0"
+  },
+  "second-njrat": {
+   "split": "second",
+   "what": "real malware",
+   "license": "Stratosphere Laboratory, CTU Prague, security-datasets-for-testing, repository under GPL-2.0"
+  },
+  "second-dridex": {
+   "split": "second",
+   "what": "real malware",
+   "license": "Stratosphere Laboratory, CTU Prague, security-datasets-for-testing, repository under GPL-2.0"
+  },
+  "second-trickbot": {
+   "split": "second",
+   "what": "real malware",
+   "license": "Stratosphere Laboratory, CTU Prague, security-datasets-for-testing, repository under GPL-2.0"
+  },
+  "second-normal-40": {
+   "split": "second",
+   "what": "normal computer",
+   "license": "Stratosphere Laboratory, CTU Prague, security-datasets-for-testing, repository under GPL-2.0"
+  },
+  "second-normal-42": {
+   "split": "second",
+   "what": "normal computer",
+   "license": "Stratosphere Laboratory, CTU Prague, security-datasets-for-testing, repository under GPL-2.0"
+  },
+  "second-normal-43": {
+   "split": "second",
+   "what": "normal computer",
+   "license": "Stratosphere Laboratory, CTU Prague, security-datasets-for-testing, repository under GPL-2.0"
+  },
+  "second-normal-45": {
+   "split": "second",
+   "what": "normal computer",
+   "license": "Stratosphere Laboratory, CTU Prague, security-datasets-for-testing, repository under GPL-2.0"
+  },
+  "second-normal-45b": {
+   "split": "second",
+   "what": "normal computer",
+   "license": "Stratosphere Laboratory, CTU Prague, security-datasets-for-testing, repository under GPL-2.0"
+  }
+ },
+ "files": [
+  {
+   "recording": "iot23-8-1-hakai",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-IoT-Malware-Capture-8-1/bro/conn.log.labeled",
+   "sha256": "4877ca8f0f01902fbd18d28b7d06cb3d0be082355b7f2c8862c9deef1782eb8a",
+   "gz": false
+  },
+  {
+   "recording": "iot23-34-1-mirai",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-IoT-Malware-Capture-34-1/bro/conn.log.labeled",
+   "sha256": "7d1d052835439d77dae246b588d7628813bbdef21fdf3b323f4b3eb2c61ef146",
+   "gz": false
+  },
+  {
+   "recording": "iot23-20-1-torii",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-IoT-Malware-Capture-20-1/bro/conn.log.labeled",
+   "sha256": "ef48ad72f65efd13d517223e61e4d877ba53a082ddb8159324b18d3f310d0711",
+   "gz": false
+  },
+  {
+   "recording": "iot23-44-1-mirai",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-IoT-Malware-Capture-44-1/bro/conn.log.labeled",
+   "sha256": "12cd99bcda78140dd5f31cf3d786642f150e42e0ebc3599190f35314e406f71f",
+   "gz": false
+  },
+  {
+   "recording": "ac-comfoo",
+   "log": "conn",
+   "repo": "NIaLliceH/c2-beacon-detection",
+   "commit": "05815f35ea46941e4dae74aeda5d99ff3635d3bc",
+   "path": "traffic/log/comfoo/conn.log",
+   "sha256": "74faf7737a1f5f1dd4cdcd5a7b0c9047f716f86ddf9b82a82746873cadddebb2",
+   "gz": false
+  },
+  {
+   "recording": "ac-comfoo",
+   "log": "dns",
+   "repo": "NIaLliceH/c2-beacon-detection",
+   "commit": "05815f35ea46941e4dae74aeda5d99ff3635d3bc",
+   "path": "traffic/log/comfoo/dns.log",
+   "sha256": "274dd089e50b1d55177b226caf7d07c3c2c85378c8e63fa415a085080ceb40a5",
+   "gz": false
+  },
+  {
+   "recording": "iot23-honeypot-4-1-hue",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-Honeypot-Capture-4-1/bro/conn.log.labeled",
+   "sha256": "aebe40ea0e03b120265a5c7bc140dd9b0d3fe2fce65559e84776b7dd5360e71e",
+   "gz": false
+  },
+  {
+   "recording": "sme11-ubuntu-0225",
+   "log": "conn",
+   "repo": "stratosphereips/IDPS-Comparison-Tool-Scripts",
+   "commit": "c1482fdfe180fc8e13eb694ad7b014806cfb85a5",
+   "path": "dataset/Experiment-VM-Linux-Ubuntu2204-1-2023-02-25/ground_truth/conn.log.labeled",
+   "sha256": "7eacb578dfd25a3735d9bf25a092263ee71a58e20692d8f55e31d57e8614c29a",
+   "gz": false
+  },
+  {
+   "recording": "sme11-ubuntu-0220",
+   "log": "conn",
+   "repo": "stratosphereips/IDPS-Comparison-Tool-Scripts",
+   "commit": "c1482fdfe180fc8e13eb694ad7b014806cfb85a5",
+   "path": "dataset/2023-02-20/2023-02-20/zeek_labeled/conn.log.labeled",
+   "sha256": "9c4c393c01efb56b880ef68171b609e37b98535ac18871dfc062aaa0ebba4c5b",
+   "gz": false
+  },
+  {
+   "recording": "iot23-21-1-torii",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-IoT-Malware-Capture-21-1/bro/conn.log.labeled",
+   "sha256": "b63db259aead078f50fc150aa97ace4d1f69576e1245334962759d978ce437eb",
+   "gz": false
+  },
+  {
+   "recording": "iot23-3-1-muhstik",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-IoT-Malware-Capture-3-1/bro/conn.log.labeled",
+   "sha256": "9851009bbca03e15089fa1a356dd4b5eee4a98161a51703626058a0b507f50d0",
+   "gz": false
+  },
+  {
+   "recording": "iot23-42-1-trojan",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-IoT-Malware-Capture-42-1/bro/conn.log.labeled",
+   "sha256": "269fa1b22d9a37e159cf41b81a213a0032d21306f5d39b4c20cb0d211b04e8aa",
+   "gz": false
+  },
+  {
+   "recording": "sme11-remcos",
+   "log": "conn",
+   "repo": "stratosphereips/StratosphereLinuxIPS",
+   "commit": "b5061a961b8348353070e168e8ea3c9101961f4b",
+   "path": "dataset/test18-malicious-ctu-sme-11-win/zeek-labeled/conn.log.labeled",
+   "sha256": "c4549138431e8827e5821f7f09ab5bdf758ec3eee5ee30c38fa8271e19b3fd94",
+   "gz": false
+  },
+  {
+   "recording": "sme11-remcos",
+   "log": "dns",
+   "repo": "stratosphereips/StratosphereLinuxIPS",
+   "commit": "b5061a961b8348353070e168e8ea3c9101961f4b",
+   "path": "dataset/test18-malicious-ctu-sme-11-win/zeek-labeled/dns.log.labeled",
+   "sha256": "e99a996775a10a7bcf9705fca6dda1486aa5c6f2132f6d1002fcc7f6f8508da4",
+   "gz": false
+  },
+  {
+   "recording": "sme11-remcos",
+   "log": "ssl",
+   "repo": "stratosphereips/StratosphereLinuxIPS",
+   "commit": "b5061a961b8348353070e168e8ea3c9101961f4b",
+   "path": "dataset/test18-malicious-ctu-sme-11-win/zeek-labeled/ssl.log.labeled",
+   "sha256": "bcf17471494434b94e9d3b5095e35c2967d6499231f0aa3493214e61c78a41f8",
+   "gz": false
+  },
+  {
+   "recording": "sme11-remcos",
+   "log": "quic",
+   "repo": "stratosphereips/StratosphereLinuxIPS",
+   "commit": "b5061a961b8348353070e168e8ea3c9101961f4b",
+   "path": "dataset/test18-malicious-ctu-sme-11-win/zeek-labeled/quic.log.labeled",
+   "sha256": "bb6fdba5cafb3fe74c92ec5a193fff4e9f918f3685beda6bddf9648e10bb5937",
+   "gz": false
+  },
+  {
+   "recording": "ac-taidoor",
+   "log": "conn",
+   "repo": "NIaLliceH/c2-beacon-detection",
+   "commit": "05815f35ea46941e4dae74aeda5d99ff3635d3bc",
+   "path": "traffic/log/taidoor/conn.log",
+   "sha256": "888d144ea9df08b01c953390819e7e8aae4d895b3be041398dbd6244c3075e90",
+   "gz": false
+  },
+  {
+   "recording": "ac-taidoor",
+   "log": "dns",
+   "repo": "NIaLliceH/c2-beacon-detection",
+   "commit": "05815f35ea46941e4dae74aeda5d99ff3635d3bc",
+   "path": "traffic/log/taidoor/dns.log",
+   "sha256": "a42c954732689912e2126db2ab545bbf54a84f7d3b90c3bedf7d928e48526988",
+   "gz": false
+  },
+  {
+   "recording": "ac-numinon",
+   "log": "conn",
+   "repo": "NIaLliceH/c2-beacon-detection",
+   "commit": "05815f35ea46941e4dae74aeda5d99ff3635d3bc",
+   "path": "traffic/test_2/log/conn.log",
+   "sha256": "a8c6bf031bd2f80543a30965b90c6f4ac51fec9066b72659457e9686c6e442c1",
+   "gz": false
+  },
+  {
+   "recording": "ac-zetaswitch",
+   "log": "conn",
+   "repo": "NIaLliceH/c2-beacon-detection",
+   "commit": "05815f35ea46941e4dae74aeda5d99ff3635d3bc",
+   "path": "traffic/test_1/log/conn.log",
+   "sha256": "c9a44e87ac1c153483074c2d3565e0f008af50cb7111de511e0b19189fed951a",
+   "gz": false
+  },
+  {
+   "recording": "rita-sample",
+   "log": "conn",
+   "repo": "activecm/rita",
+   "commit": "409f18ef9b674e86602812ed76bbc82a3ce88e7a",
+   "path": "test_data/valid_tsv/conn.log.gz",
+   "sha256": "529f81a7d45fcfd8773fcedfe3a0d4953bb6a09dedf96adc1f04313a34effbf2",
+   "gz": true
+  },
+  {
+   "recording": "rita-sample",
+   "log": "dns",
+   "repo": "activecm/rita",
+   "commit": "409f18ef9b674e86602812ed76bbc82a3ce88e7a",
+   "path": "test_data/valid_tsv/dns.log.gz",
+   "sha256": "9a635b369623d8cbf2c3f5b6024388ed5df33097718009873a73dacb59125a67",
+   "gz": true
+  },
+  {
+   "recording": "rita-sample",
+   "log": "http",
+   "repo": "activecm/rita",
+   "commit": "409f18ef9b674e86602812ed76bbc82a3ce88e7a",
+   "path": "test_data/valid_tsv/http.log.gz",
+   "sha256": "18fbac889905236432e1992c3431a762793993d0a0ef6bbace9e1f65b0e2c81b",
+   "gz": true
+  },
+  {
+   "recording": "rita-sample",
+   "log": "ssl",
+   "repo": "activecm/rita",
+   "commit": "409f18ef9b674e86602812ed76bbc82a3ce88e7a",
+   "path": "test_data/valid_tsv/ssl.log.gz",
+   "sha256": "0c7004b265cba91cc8afbde2bea0e9fa4c9663596ee59b1be721ee4494177e93",
+   "gz": true
+  },
+  {
+   "recording": "iot23-honeypot-5-1-echo",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-Honeypot-Capture-5-1/bro/conn.log.labeled",
+   "sha256": "f36db06e7d6ba7364e932a5b003f75835e004b320d70019e8a2f0ba8685d9262",
+   "gz": false
+  },
+  {
+   "recording": "iot23-honeypot-7-1-somfy",
+   "log": "conn",
+   "repo": "marcosaraujomvma/paillier-edge-exp",
+   "commit": "8302f19b8c4f7ed7f29f84b19eda8135c4c2f3e6",
+   "path": "experiments/IoTScenarios/CTU-Honeypot-Capture-7-1/Somfy-01/bro/conn.log.labeled",
+   "sha256": "fb37fb38393c48b064d3afd373b075ffe31063d4924a2df1c5d13fc490b830cc",
+   "gz": false
+  },
+  {
+   "recording": "sme11-win7ad",
+   "log": "conn",
+   "repo": "stratosphereips/IDPS-Comparison-Tool-Scripts",
+   "commit": "c1482fdfe180fc8e13eb694ad7b014806cfb85a5",
+   "path": "dataset/Experiment-VM-Microsoft-Windows7AD-1-2023-02-26/zeek_labeled/conn.log.labeled",
+   "sha256": "73e0eae03e29352d8a7ab02a88a0b929a2d1c09a683d3bfd704c254748b927df",
+   "gz": false
+  },
+  {
+   "recording": "second-njrat",
+   "log": "conn",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "001-zeek-scenario-malicious/data/labeled-conn.log",
+   "sha256": "0871016451ce1ebf8713bc0b117079c490615290cbff034b735d096b35722e82",
+   "size": 146618,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-dridex",
+   "log": "conn",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "017-zeek-malicious/data/conn.log.labeled",
+   "sha256": "d7fe82397910cefdf077d6d8b2f99fe336a24a9c8cca8345f9880fc812ff393c",
+   "size": 5606482,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-dridex",
+   "log": "dns",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "017-zeek-malicious/data/dns.log.labeled",
+   "sha256": "85735212537547edf12285480c118842258b6dcf8a576c9dee398cf857190737",
+   "size": 233549,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-dridex",
+   "log": "http",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "017-zeek-malicious/data/http.log.labeled",
+   "sha256": "13008036a19969aa7cb5e337bc3a7e977bfde25f5b12f6636b4ec6e1964a35e3",
+   "size": 1021,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-dridex",
+   "log": "ssl",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "017-zeek-malicious/data/ssl.log.labeled",
+   "sha256": "0e239172c351eff9ff5df744f01905355056ad402153809a7c2eafeaec488b7b",
+   "size": 101320,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-trickbot",
+   "log": "conn",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "022-zeek-malicious/data/conn.log.labeled",
+   "sha256": "e6712d28d6ffeaf0bef76fdab6e9b575d1e9be933221bbf4c2e4a553f7397094",
+   "size": 705351,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-trickbot",
+   "log": "dns",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "022-zeek-malicious/data/dns.log.labeled",
+   "sha256": "96b25978d8afb7db3705612477ed5f49ce31a9207e2016d44214a5d8a3e4ceda",
+   "size": 13636,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-trickbot",
+   "log": "http",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "022-zeek-malicious/data/http.log.labeled",
+   "sha256": "b2ee638ad9e2d8cf80b53163129cb78bfe343985a3ed29c8a548d99536280e89",
+   "size": 1764,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-trickbot",
+   "log": "ssl",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "022-zeek-malicious/data/ssl.log.labeled",
+   "sha256": "5c34af98656619807b389182bc8c487a6742bdd74259c517c64a4eaee06cd084",
+   "size": 26912,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-40",
+   "log": "conn",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "008-zeek-mixed/data/conn.log.labeled",
+   "sha256": "d8ebdbd675c1659b4b283fcd26ad0dad8a2043ed6ca37f9806c11d99f24ba40f",
+   "size": 895488,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-40",
+   "log": "http",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "008-zeek-mixed/data/http.log.labeled",
+   "sha256": "3adf5219b89e9d79c35600e02462d921c1b1a29dc8eef30156bd87667664b7b9",
+   "size": 139045,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-40",
+   "log": "ssl",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "008-zeek-mixed/data/ssl.log.labeled",
+   "sha256": "4965ac9a0908e06ed415e769f34b9fd03b6a98745232b1bc3e91f7c5c53bbf73",
+   "size": 121368,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-42",
+   "log": "conn",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "010-zeek-mixed/data/conn.log.labeled",
+   "sha256": "bb3695adceea9984948c9c784828a816f3d0e8d165f713503ec8e3facc1c4585",
+   "size": 848849,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-42",
+   "log": "dns",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "010-zeek-mixed/data/dns.log.labeled",
+   "sha256": "dcb3f3beaeb1c7f1187665892926360f43fd446a51bb8965ac3b58974ea9a11b",
+   "size": 1970,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-42",
+   "log": "http",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "010-zeek-mixed/data/http.log.labeled",
+   "sha256": "7eac5e3516dd0c6b8fdfc2bf6f60cff3368c01e08d6637e109401a3128e3a071",
+   "size": 1910,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-42",
+   "log": "ssl",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "010-zeek-mixed/data/ssl.log.labeled",
+   "sha256": "46ca45370bf03cb1ce47d6fcf3bebfb9427ca98550709fca7992400f9cc66b65",
+   "size": 178042,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-43",
+   "log": "conn",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "011-zeek-mixed/data/conn.log.labeled",
+   "sha256": "77e50a7fd5f71568354b3c903d7823e51b570c51b408c62a108a9cd78cbeeb87",
+   "size": 1423990,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-43",
+   "log": "dns",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "011-zeek-mixed/data/dns.log.labeled",
+   "sha256": "cd9ab64e566d4e1b008cfe8f18baa6d17c069be9e99d7ab956811f980a38ea6d",
+   "size": 1216,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-43",
+   "log": "http",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "011-zeek-mixed/data/http.log.labeled",
+   "sha256": "97e48c4dd9b08fac6aff0dbc11b5f76c4659922682936e7d69fd15b9ee3e62e8",
+   "size": 7960,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-43",
+   "log": "ssl",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "011-zeek-mixed/data/ssl.log.labeled",
+   "sha256": "5af1ff6419b029e8f229dd764d5eb9ed5060f6d2c3e12d5e137e856c944454b7",
+   "size": 498141,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-45",
+   "log": "conn",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "013-zeek-mixed/data/conn.log.labeled",
+   "sha256": "3860f34a3eb6e75c4ee952a8cc57df250663f97af28fa4465ddbceb1adeffa8f",
+   "size": 9052916,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-45",
+   "log": "dns",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "013-zeek-mixed/data/dns.log.labeled",
+   "sha256": "0b9c1da539257361de88604de7022fdf6db2aff73030b075a2d79bfef727bf67",
+   "size": 820,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-45",
+   "log": "http",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "013-zeek-mixed/data/http.log.labeled",
+   "sha256": "990bd5212edb657ffb45faebc9b227a2c8b331cad4ef754f10bb8424670bdced",
+   "size": 5582,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-45",
+   "log": "ssl",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "013-zeek-mixed/data/ssl.log.labeled",
+   "sha256": "c4b3674eb306b8b9cd53d224c80adea80b21e56569bdf48fcec3eda1b6e56372",
+   "size": 82058,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-45b",
+   "log": "conn",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "037-zeek-mixed/data/conn.log.labeled",
+   "sha256": "c524ab6c97850b0aa11e43c7181697420168d9681332d8ee43c6b4086e9b8a9f",
+   "size": 1014953,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-45b",
+   "log": "http",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "037-zeek-mixed/data/http.log.labeled",
+   "sha256": "462657486fd564af61ca887051cedf1ef52bc2a5efd0e111018acc89bbc5b203",
+   "size": 75941,
+   "lfs": true,
+   "gz": false
+  },
+  {
+   "recording": "second-normal-45b",
+   "log": "ssl",
+   "repo": "stratosphereips/security-datasets-for-testing",
+   "commit": "e1222857270a6e405fd09b097a139c19e702abc3",
+   "path": "037-zeek-mixed/data/ssl.log.labeled",
+   "sha256": "77e19c495053bef16d8a966e7c02db9cabe5a51b59b1ded06e4b977c9d6d6d88",
+   "size": 199559,
+   "lfs": true,
+   "gz": false
+  }
+ ],
+ "owners": {
+  "name": "owners.tgz",
+  "url": "https://registry.npmjs.org/@ip-location-db/asn/-/asn-2.3.2026061719.tgz",
+  "sha256": "b9425daf2f011c28f8586685d4f89166e77627e2c15fd93c6262c3e2dead6153",
+  "member": "package/asn-ipv4-num.csv",
+  "package": "@ip-location-db/asn 2.3.2026061719",
+  "license": "CC BY 4.0. Data by routeviews.org, nro.net and DB-IP.com"
+ }
+}

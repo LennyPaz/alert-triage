@@ -1,0 +1,360 @@
+{
+ "about": "What the documentation of each recording names: the infected computers and the attacker's servers (address, port or null for any port). Only cases.py and the tests read this. The agent never does.",
+ "recordings": {
+  "iot23-8-1-hakai": {
+   "says": "Hakai on an infected IoT device. Flows to the controller carry the label C&C.",
+   "infected": [
+    "192.168.100.113"
+   ],
+   "servers": [
+    [
+     "178.128.185.250",
+     50
+    ],
+    [
+     "128.185.250.50",
+     50
+    ]
+   ]
+  },
+  "iot23-34-1-mirai": {
+   "says": "Mirai. Label C&C on the IRC style channel, plus DDoS and scan flows.",
+   "infected": [
+    "192.168.1.195"
+   ],
+   "servers": [
+    [
+     "185.244.25.235",
+     6667
+    ]
+   ]
+  },
+  "iot23-20-1-torii": {
+   "says": "Torii. Label C&C-Torii on 16 flows. The channel is mostly two connections that stay open for 11 h.",
+   "infected": [
+    "192.168.100.103"
+   ],
+   "servers": [
+    [
+     "66.85.157.90",
+     443
+    ]
+   ]
+  },
+  "iot23-44-1-mirai": {
+   "says": "Mirai. Label C&C on 24 flows inside 3 minutes of a 2 h capture.",
+   "infected": [
+    "192.168.1.199"
+   ],
+   "servers": [
+    [
+     "46.101.251.172",
+     80
+    ],
+    [
+     "46.101.251.172",
+     23
+    ]
+   ]
+  },
+  "ac-comfoo": {
+   "says": "Comfoo traffic replicated with Cobalt Strike, 30 s sleep, 20% jitter (vendor page).",
+   "infected": [
+    "192.168.99.52"
+   ],
+   "servers": [
+    [
+     "68.183.138.51",
+     null
+    ]
+   ]
+  },
+  "iot23-honeypot-4-1-hue": {
+   "says": "Philips Hue bridge, not infected. All flows labeled benign.",
+   "infected": [],
+   "servers": []
+  },
+  "sme11-ubuntu-0225": {
+   "says": "Ubuntu 22.04 machine, all flows labeled Benign.",
+   "infected": [],
+   "servers": []
+  },
+  "sme11-ubuntu-0220": {
+   "says": "Same Ubuntu machine on another day. Labels Benign or Unknown, none malicious.",
+   "infected": [],
+   "servers": []
+  },
+  "iot23-21-1-torii": {
+   "says": "Torii on a second device. Label C&C-Torii on 14 flows.",
+   "infected": [
+    "192.168.100.113"
+   ],
+   "servers": [
+    [
+     "66.85.157.90",
+     443
+    ]
+   ]
+  },
+  "iot23-3-1-muhstik": {
+   "says": "Muhstik. Label C&C on only 8 flows to 5 addresses in 36 h, the rest is scanning.",
+   "infected": [
+    "192.168.2.5"
+   ],
+   "servers": [
+    [
+     "111.230.241.23",
+     2407
+    ],
+    [
+     "51.38.81.99",
+     2407
+    ],
+    [
+     "185.61.149.22",
+     2407
+    ],
+    [
+     "54.39.23.28",
+     2407
+    ],
+    [
+     "185.47.129.56",
+     2407
+    ]
+   ]
+  },
+  "iot23-42-1-trojan": {
+   "says": "Trojan. Label C&C-FileDownload on 3 flows, no repeating channel.",
+   "infected": [
+    "192.168.1.197"
+   ],
+   "servers": [
+    [
+     "104.24.97.120",
+     80
+    ],
+    [
+     "104.24.96.120",
+     80
+    ]
+   ]
+  },
+  "sme11-remcos": {
+   "says": "Remcos RAT on Windows 7, first 5000 packets (8 minutes). Labels written by hand by the authors.",
+   "infected": [
+    "192.168.1.107"
+   ],
+   "servers": [
+    [
+     "66.63.168.35",
+     5888
+    ]
+   ]
+  },
+  "ac-taidoor": {
+   "says": "Taidoor traffic replicated with Cobalt Strike, 40 s sleep, 35% jitter (vendor page).",
+   "infected": [
+    "192.168.99.51"
+   ],
+   "servers": [
+    [
+     "104.248.234.238",
+     null
+    ]
+   ]
+  },
+  "ac-numinon": {
+   "says": "Numinon lab C2: 10 s beacon with 20% jitter, then one open WebSocket, then 180 s with 50% jitter (vendor page).",
+   "infected": [
+    "192.168.2.115"
+   ],
+   "servers": [
+    [
+     "64.23.212.29",
+     null
+    ]
+   ]
+  },
+  "ac-zetaswitch": {
+   "says": "ZetaSwitch lab C2: DNS heartbeat every 5 s with 50% jitter and 1 h pauses, then HTTP (vendor page).",
+   "infected": [
+    "192.168.2.115"
+   ],
+   "servers": [
+    [
+     "172.208.51.75",
+     null
+    ]
+   ]
+  },
+  "rita-sample": {
+   "says": "24 h office lab network. RITA's own test expects 10.55.100.111 -> 165.227.216.194 as a beacon and names 192.168.88.2 -> 165.227.88.15 a known strobe (dnscat2 over DNS).",
+   "infected": [
+    "10.55.100.111",
+    "192.168.88.2"
+   ],
+   "servers": [
+    [
+     "165.227.216.194",
+     null
+    ],
+    [
+     "165.227.88.15",
+     null
+    ]
+   ]
+  },
+  "iot23-honeypot-5-1-echo": {
+   "says": "Amazon Echo, not infected. All flows labeled benign.",
+   "infected": [],
+   "servers": []
+  },
+  "iot23-honeypot-7-1-somfy": {
+   "says": "Somfy door lock, not infected. All flows labeled benign.",
+   "infected": [],
+   "servers": []
+  },
+  "sme11-win7ad": {
+   "says": "Windows 7 domain machine, flows labeled Benign or Unknown.",
+   "infected": [],
+   "servers": []
+  },
+  "second-njrat": {
+   "says": "NjRAT on a Windows computer, the first 992 lines. The authors' label CC on 244 flows.",
+   "infected": [
+    "192.168.1.115"
+   ],
+   "servers": [
+    [
+     "41.108.179.197",
+     1177
+    ],
+    [
+     "85.31.204.81",
+     443
+    ],
+    [
+     "54.247.115.15",
+     443
+    ],
+    [
+     "216.58.201.70",
+     443
+    ],
+    [
+     "52.57.198.59",
+     443
+    ]
+   ]
+  },
+  "second-dridex": {
+   "says": "Dridex on a Windows computer, day 1. The authors' label CC on three servers, CC-with-MITM-from-analysts on two.",
+   "infected": [
+    "192.168.1.122"
+   ],
+   "servers": [
+    [
+     "67.208.113.15",
+     443
+    ],
+    [
+     "81.169.128.232",
+     4743
+    ],
+    [
+     "37.187.54.76",
+     443
+    ],
+    [
+     "107.170.231.118",
+     4143
+    ],
+    [
+     "176.9.116.3",
+     3889
+    ]
+   ]
+  },
+  "second-trickbot": {
+   "says": "Trickbot on a Windows computer, day 1. The authors' label CC on eight servers. 21 more servers never answer, their flows are labeled malicious.",
+   "infected": [
+    "192.168.1.113"
+   ],
+   "servers": [
+    [
+     "177.251.27.6",
+     449
+    ],
+    [
+     "209.205.188.238",
+     449
+    ],
+    [
+     "82.202.226.189",
+     443
+    ],
+    [
+     "76.16.105.16",
+     449
+    ],
+    [
+     "73.252.252.62",
+     449
+    ],
+    [
+     "67.209.219.92",
+     449
+    ],
+    [
+     "200.111.97.235",
+     449
+    ],
+    [
+     "177.250.126.51",
+     449
+    ]
+   ]
+  },
+  "second-normal-40": {
+   "says": "A normal Windows computer of a real person, one day. Labels benign, plus attacks from the internet.",
+   "infected": [],
+   "servers": [],
+   "home": [
+    "147.32.81.167"
+   ]
+  },
+  "second-normal-42": {
+   "says": "A normal Windows computer of a real person, one day. Labels benign, plus attacks from the internet.",
+   "infected": [],
+   "servers": [],
+   "home": [
+    "147.32.83.234"
+   ]
+  },
+  "second-normal-43": {
+   "says": "A normal Windows computer of a real person, one day. Labels benign, plus attacks from the internet.",
+   "infected": [],
+   "servers": [],
+   "home": [
+    "147.32.83.165"
+   ]
+  },
+  "second-normal-45": {
+   "says": "A normal computer of a real person, one day with BitTorrent. The flows out of it have the label Background.",
+   "infected": [],
+   "servers": [],
+   "home": [
+    "147.32.85.12"
+   ]
+  },
+  "second-normal-45b": {
+   "says": "The same normal computer on another day.",
+   "infected": [],
+   "servers": [],
+   "home": [
+    "147.32.85.12"
+   ]
+  }
+ }
+}
