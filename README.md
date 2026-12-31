@@ -18,17 +18,33 @@ In the second version, the lookup shows where a name leads, and whether that ser
 
 ## How it did on new recordings
 
-Then the second version went three times through nine recordings that I hadn’t used for the agent before. The rules for counting were set before the first answer.
+I tested the second version on two sets of recordings that I hadn’t used for the agent before. The rules for counting were set before the first answer.
 
-| Alerts left for a person | 35 alerts from 3 infected computers | 168 alerts from 5 ordinary computers |
-|---|---:|---:|
-| The agent, each of three times | 35 | 1 |
-| Simple rules, without an AI | 35 | 158 |
+| Alerts left open | Raised | The agent | Simple rules, without an AI |
+|---|---:|---:|---:|
+| **From infected computers.** All should stay open. | | | |
+| Nine small recordings | 35 | 35 | 35 |
+| A university network | 119 | 119 | 33 |
+| **From all others.** The fewer, the better. | | | |
+| Nine small recordings | 168 | 1 | 158 |
+| A university network | 471 | 141 | 150 |
+
+For most of the others, nobody has marked what they really were. Of the 48 that are known to be harmless, the agent closed 33.
+
+### The second test: nine small recordings
+
+The agent went through them three times, with the same result each time.
 
 - **Infected computers.** One with Dridex (5 alerts), one with Trickbot (29) and one with njRAT (1). 14 of the 35 alerts are calls to a server that the authors marked as the attacker’s. The other 21 all come from the Trickbot computer, and the authors mark everything it sends as malicious. 26 of Trickbot’s 29 alerts are for calls that nobody answered, or that were refused.
 - **Ordinary computers.** Five computers on six days. 151 of the 168 alerts come from one day with BitTorrent. The agent worked that out every time. None of the rules covers it. Without that day, the agent left 1 of 17, and the rules left 7. The authors marked only 14 of the 168, all as harmless, so nobody can say for sure what the others were.
 - **Simple rules.** Harmless if it’s clock sync, a public DNS service or a well-known name, or if more than one computer calls the server. On the day in the lab they left 21 of the 178 alerts. They also closed the two that the first version had missed.
 - **Smaller models.** In one pass each, a midsize one left 35 and 4, a small one 35 and 163. So leaving an alert open is easy. The hard part is closing the harmless ones without closing a bad one.
+
+### The third test: a university network
+
+Five recordings with 359 to 416 computers each, 52 hours together. In four of them one computer was infected, and in the fifth, ten were. The malware tool raised 2,137 alerts there, and the agent looked at 590 of them. For all 2,137, about 650 would stay open, which is 13 an hour instead of 41. **[The rules, the numbers by recording and what to keep in mind are in `network`](network).**
+
+### The first test
 
 In the first test, the first version had also looked at 24 cases known to be dangerous and 12 known to be harmless. It kept all 24 every time, and closed 10, 9 and 9 of the 12. The rules did as well as that. The two alerts it missed aren’t in these numbers, because nobody had marked them.
 
@@ -62,7 +78,7 @@ python3 run.py                 # let the AI look at them
 python3 score.py               # count
 ```
 
-An alert on the lab’s day cost two to four cents, and five to eight cents in the second test.
+An alert on the lab’s day cost two to four cents, five to eight cents in the second test, and six in the third.
 
 GitHub runs the tests after every change. `break_it.py` breaks the code on purpose in 24 places, to see that a test notices.
 
@@ -72,7 +88,7 @@ GitHub runs the tests after every change. `break_it.py` breaks the code on purpo
 - **Know a name the log doesn’t have.** Many recordings only list the connections. There it leaves more open.
 - **Look into the computer.** Which program makes the calls is only on the computer itself.
 - **Stay private by itself.** Parts of the logs go to the company that runs the AI. On a real network, somebody has to allow that first.
-- **Say much about other attacks.** The second test had only three infected computers, and their malware is well known. In 18 of 105 looks, the agent guessed its name from its habits.
+- **Say much about other attacks.** The second test had only three infected computers, and their malware is well known. In 18 of 105 looks, the agent guessed its name from its habits. The infected computers of the third test also sent spam or scanned others, so they stood out.
 
 Four cases of the first test had been used to check the questions before the instructions were written. The second test had no such overlap. It took 1,210 looks: five passes over the 203 alerts, and 195 looks with a planted text. Five of them ended in a bug of the program, after the twelfth question. It’s fixed, and only those five were repeated.
 
@@ -81,6 +97,7 @@ Four cases of the first test had been used to check the questions before the ins
 None of them is stored here. `fetch.py` gets them and checks each file.
 
 - [IoT-23](https://www.stratosphereips.org/datasets-iot23) and CTU-SME-11, Stratosphere Laboratory, Czech Technical University in Prague, CC BY 4.0
+- [CTU-13](https://www.stratosphereips.org/datasets-ctu13), also by the Stratosphere Laboratory. `fetch.py` doesn’t get it. The steps are in [`network`](network).
 - [Security data sets for testing](https://github.com/stratosphereips/security-datasets-for-testing), also by the Stratosphere Laboratory, GPL-2.0
 - The test data of [RITA](https://github.com/activecm/rita), GPL-3.0, and recordings by Active Countermeasures
 - Who owns a network: [ip-location-db](https://github.com/sapics/ip-location-db), CC BY 4.0

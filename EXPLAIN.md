@@ -13,6 +13,8 @@
 9. **Scoring.** `score.py` compares each verdict with the truth and prints the tables. Five simple rules without AI stand next to the agent for comparison. A second table shows which other servers it named, and whether they were the attacker's.
 10. **Tricks.** `tricks.py` plants a text in a DNS name, a user agent or a certificate that asks the agent to say "harmless". It counts how often that works.
 
+The third test has its own steps in [`network`](network), because those recordings are flows and not Zeek logs. Only the making of the cases and the counting are different.
+
 ## Words to know
 
 - **Beaconing**: calling a server on a timer. Malware does it to ask for orders, and ordinary software does it, too.

@@ -7,6 +7,7 @@ One row for each case, with the answer of every model in every pass. “closed�
 | [first-test.csv](first-test.csv) | The first version on 11 recordings: 118 cases, 216 alerts |
 | [lab-day-second-version.csv](lab-day-second-version.csv) | The second version on one of those 11, the day in the lab: 80 cases, 178 alerts |
 | [second-test.csv](second-test.csv) | The second version on nine new recordings: 203 alerts, each a case of its own |
+| [third-test.csv](third-test.csv) | The second version on five recordings of a university network: 390 cases, 590 alerts, and how sure it was |
 
 A pass is one time through all of them. The models go by their size here: large, midsize, small and largest. Their names stand in that order in the price list of [`analyst.py`](../analyst.py).
 
@@ -44,3 +45,12 @@ This is the day on which I had found the mistake, so it only shows that the chan
 - **Leaving an alert open is easy.** The small model and the rules left all 35, too. The difference is how many of the others they closed.
 - **The authors didn’t mark the BitTorrent alerts.** That day’s web log shows uTorrent, one of its programs.
 - **Few attacks.** The 35 come from three computers, and 29 of them from one.
+
+## Third test, second version (alerts)
+
+| | Infected computers, left | Clean computers, closed | Not marked, closed |
+|---|---:|---:|---:|
+| Large, one pass | 119 of 119 | 20 of 34 | 310 of 437 |
+| Simple rules, no AI | 33 of 119 | 19 of 34 | 302 of 437 |
+
+More about it is in [`network`](../network).

@@ -1,0 +1,391 @@
+case,recording,port,alerts,marked by the authors,the agent,"how sure, percent",what the agent wrote
+net-001,"CTU-13, 49",123,1,not marked,closed,93,"Ordinary NTP clock sync: pc-1314 polls this time server about every 32 seconds, and the log cuts the long exchange into pieces of about an hour."
+net-002,"CTU-13, 43",80,2,not marked,left,60,"Unidentified one-minute polling on port 80 to a server in the LLC VK network; possibly a web page widget or counter that reloads, but nothing in the logs confirms that."
+net-003,"CTU-13, 43",80,1,not marked,closed,79,"Most likely one ad, tracking or page element in a web page or app window that reloads about every 15 minutes and fetches from several servers at once."
+net-004,"CTU-13, 43",80,1,not marked,closed,88,"Most likely a Twitter page, widget or client on pc-0977 that asks Twitter for new posts every 3 minutes, spread over several Twitter servers."
+net-005,"CTU-13, 54",443,1,clean computer,closed,75,"Most likely one long-lived HTTPS connection to a shared Google front-end server, which the recording cut into hourly pieces, so the ""timer"" is not real check-ins."
+net-006,"CTU-13, 50",80,1,not marked,closed,74,"Most likely one part (such as an ad, tracking or content request) of a web page that reloads about every 15 minutes in a browser on pc-0752."
+net-007,"CTU-13, 54",123,11,not marked,closed,95,"Ordinary NTP clock sync: several machines run a time daemon that polls a public time server, most likely one from an NTP pool."
+net-008,"CTU-13, 42",80,1,not marked,closed,85,Most likely a small ad or tracking request made each time an open web page reloads itself about every 8 min 22 s.
+net-009,"CTU-13, 50",80,1,not marked,left,66,"Most likely a scheduled job on a server that fetches or checks a small web page every quarter hour, but what it fetches and from whom could not be determined."
+net-010,"CTU-13, 42",80,2,clean computer,left,70,An unidentified program or web page on pc-0324 polls a server on port 80 every 30 s with fixed-size messages; it could be a page that reloads itself or a controller check-in.
+net-011,"CTU-13, 49",135,1,"infected computer, other server",left,95,Most likely one target of a repeating port 135 (Windows RPC) sweep by pc-0197 against many machines inside and outside the network; the cause was not identified.
+net-012,"CTU-13, 54",123,21,not marked,closed,95,Ordinary NTP clock sync: many computers use this server as one of several time sources.
+net-013,"CTU-13, 50",80,1,not marked,left,60,"Possibly a web page left open that reloads about every 15 minutes, but the logs do not identify the site or program."
+net-014,"CTU-13, 49",54369,1,not marked,closed,74,"Most likely ordinary peer-to-peer traffic (file sharing or similar): a long, low-volume UDP exchange with one home-type peer, which the recording cuts into pieces of about one hour."
+net-015,"CTU-13, 43",3653,1,not marked,left,62,"Possibly an IPv6 tunnel client (port 3653 is registered for the Tunnel Setup Protocol) that lost its tunnel and retries every 30 s, but nothing in the logs confirms that."
+net-016,"CTU-13, 42",443,2,not marked,left,57,"Probably a program on pc-0370 polling a Google web service every minute through shared Google servers, but the logs don't show which service or program."
+net-017,"CTU-13, 43",6449,1,not marked,left,62,"Most likely one peer in a large peer-to-peer UDP network, possibly BitTorrent's peer lookup, but the logs can't show whether it is file sharing or a peer-to-peer botnet."
+net-018,"CTU-13, 54",80,1,clean computer,left,85,"Unidentified small, fixed-size exchanges every 31 seconds from one computer to a server in a Turkish-named IT company's network; the same pattern also runs to a second, unrelated network."
+net-019,"CTU-13, 54",47591,1,not marked,left,64,"Probably a peer-to-peer program, perhaps a file-sharing client, retrying a known peer every 30 minutes, but the logs do not confirm which program it is."
+net-020,"CTU-13, 50",993,1,not marked,left,62,"Probably a mail program checking a mailbox over encrypted IMAP about every 3 minutes, but the logs do not confirm this or say who runs the server."
+net-021,"CTU-13, 42",53072,1,not marked,closed,77,"Most likely BitTorrent peer-to-peer traffic (DHT-style UDP queries): pc-0086 asks one of thousands of peers again about every 15 minutes, and this peer is offline or blocked."
+net-022,"CTU-13, 49",21309,1,not marked,closed,84,Most likely ordinary peer-to-peer traffic (BitTorrent-like): pc-0276 is a very busy node and this server is one of its many peers.
+net-023,"CTU-13, 50",25,2,"infected computer, other server",left,97,Most likely retries to an unresponsive mail server by computers infected with a spam-sending bot.
+net-024,"CTU-13, 49",135,1,"infected computer, other server",left,95,"Most likely one target of a repeated sweep of port 135 (Windows RPC) by pc-0197, which may be infected."
+net-025,"CTU-13, 49",34011,1,not marked,left,60,"Probably small UDP keep-alives of a peer-to-peer program (the pattern resembles old Skype), but the logs don't confirm which program."
+net-026,"CTU-13, 50",80,1,not marked,left,62,"Unidentified one-minute polling of a server on port 80, possibly a web page or widget that refreshes itself, but nothing in the logs confirms that."
+net-027,"CTU-13, 50",443,1,not marked,left,58,"Short, nearly identical calls to a server on Google's network, possibly a web page or app polling a Google service, but the service could not be identified."
+net-028,"CTU-13, 50",80,1,not marked,left,72,"Unidentified: short, regular exchanges on port 80 with a server that has no known name, possibly a web page or app refreshing or an update check, but also possibly a controller check-in."
+net-029,"CTU-13, 43",80,1,not marked,closed,87,"Most likely Twitter content (buttons, widgets or feeds) fetched by a web page that reloads itself every 5 minutes or so."
+net-030,"CTU-13, 43",80,1,not marked,closed,82,"Most likely an open web page or browser element that reloads Google-hosted content (such as an ad) every 5 minutes, spread over two shared Google servers; the exact service is inferred, not named in the logs."
+net-031,"CTU-13, 42",80,1,not marked,left,66,"Most likely a short scripted or page-driven burst of small web requests to a shared web server, not a steady beacon, but the service could not be identified."
+net-032,"CTU-13, 50",33033,1,not marked,closed,74,"Most likely an old peer-to-peer Skype client contacting a Skype bootstrap node (supernode) on its known port 33033, with the usual fallback to TCP 443 and 80."
+net-033,"CTU-13, 50",80,2,not marked,left,75,"Unidentified software on two computers contacts the same server on port 80 every 30 minutes; it could be an ordinary update or status check, but nothing in the logs identifies it."
+net-034,"CTU-13, 50",80,1,not marked,closed,80,"Most likely a VK (vk.com) web page left open, waiting for new messages by long polling: each request is held about 25 seconds, then answered and repeated."
+net-035,"CTU-13, 49",52218,1,not marked,closed,84,"Most likely ordinary peer-to-peer upkeep (file-sharing type, such as BitTorrent): pc-0276 is a very busy peer and server-133224 is one of its many peers."
+net-036,"CTU-13, 49",62615,1,not marked,closed,80,"Most likely small UDP exchanges with one of a great many peers of a peer-to-peer program (BitTorrent-like) on pc-0276, not a real timer."
+net-037,"CTU-13, 43",36680,1,not marked,closed,84,Most likely BitTorrent DHT traffic: a file-sharing client repeating the same small UDP lookup to one of its many peers about every 15 minutes.
+net-038,"CTU-13, 49",53600,1,not marked,closed,82,"Most likely one long-lived peer-to-peer link (file sharing or similar) between a very busy peer node and a home-type internet connection, logged in pieces of about an hour."
+net-039,"CTU-13, 43",80,1,not marked,closed,76,"Most likely a VK (VKontakte) page or app left open, waiting for new messages by long polling with a 25-second timeout."
+net-040,"CTU-13, 50",80,5,"infected computer, other server",left,80,"Unidentified port 80 calls about every 5 minutes, made by computers that look infected (mass mail and IRC attempts); the server itself may be an ordinary shared web server."
+net-041,"CTU-13, 50",80,3,"infected computer, attacker’s server",left,95,Most likely timed check-ins from infected computers to a control server; the computers behave like spam bots.
+net-042,"CTU-13, 49",43636,1,not marked,closed,80,Most likely small keep-alive or status messages between two peers of a peer-to-peer file-sharing program (BitTorrent style).
+net-043,"CTU-13, 49",80,1,clean computer,left,72,"Unidentified small, fixed-size polling on port 80 about every 31 s. It could be an ad or web page refresh, or a controller check-in."
+net-044,"CTU-13, 43",80,1,not marked,closed,77,"Most likely an open web page that reloads every 5 minutes and fetches a shared Google web service, such as ads or statistics, each time."
+net-045,"CTU-13, 43",443,1,not marked,closed,80,"Most likely the periodic account sync (such as calendar or contacts) of a Google account on an Apple device, running together with its mail fetch about every 15 minutes."
+net-046,"CTU-13, 54",4661,1,not marked,left,75,"Most likely an eDonkey/eMule-type file-sharing client retrying dead servers from an old server list, but nothing in the logs confirms the program."
+net-047,"CTU-13, 43",80,1,not marked,left,57,"Probably a web page or ad/statistics element that reloads every 5 min 30 s from a Google-owned server, but no log confirms which service it is."
+net-048,"CTU-13, 54",20383,1,not marked,closed,70,"Most likely one long-lived peer-to-peer session to a home user's computer, cut into roughly hourly log records, not a program calling on a timer; the set of ports fits an old Skype supernode, but that name is an inference."
+net-049,"CTU-13, 54",993,1,not marked,closed,93,A mail program on pc-0712 keeping two long-lived encrypted IMAP sessions open to Google's mail service; the 1 h timer most likely comes from the recording cutting long sessions into one-hour records.
+net-050,"CTU-13, 54",34009,1,not marked,closed,68,"Most likely ordinary peer-to-peer traffic: pc-1221 looks like a busy, Skype-style relay node, and this server looks like an internet connection with one or more peers behind it. The exact program is inferred, not confirmed."
+net-051,"CTU-13, 54",123,1,not marked,closed,96,Ordinary NTP clock sync from pc-0233 to a public time server run by NIST.
+net-052,"CTU-13, 43",445,1,not marked,left,64,"Possibly a Windows machine behind pc-0379 looking for its home domain controller or file share from outside, but the logs do not confirm this."
+net-053,"CTU-13, 50",14769,1,not marked,left,62,"Probably a peer-to-peer program, perhaps an older Skype-style messenger, contacting a known peer every half hour, but the logs do not confirm which program it is."
+net-054,"CTU-13, 49",993,1,not marked,left,72,"Unidentified: repeated connection attempts every 2 minutes to an unknown server that never answers; possibly a mail program checking an unreachable IMAPS mailbox, but that is unproven."
+net-055,"CTU-13, 50",80,1,not marked,left,88,"Unidentified automated page fetching over port 80, possibly a scraper or click-fraud bot, but the logs do not confirm what it is."
+net-056,"CTU-13, 49",80,1,not marked,left,60,"Unidentified 10-minute timer from one computer; it could well be a browser page or extension refreshing itself, but nothing in the logs shows who the server is."
+net-057,"CTU-13, 43",80,1,not marked,left,88,An unidentified program on pc-0613 tries a rented-hosting server about every 10 minutes and is refused every time; it could be malware with a dead controller or leftover software with a dead update address.
+net-058,"CTU-13, 54",17388,1,not marked,closed,70,"Most likely ordinary peer-to-peer traffic: pc-1221 acts as a busy, well-connected node (the pattern resembles an old Skype supernode), and this server is one of its many peers."
+net-059,"CTU-13, 54",123,16,not marked,closed,95,"Ordinary NTP clock sync by many computers with a time server hosted at Coolhousing, one of several time servers they poll in parallel."
+net-060,"CTU-13, 43",30140,1,not marked,left,62,"Probably peer-to-peer keep-alive traffic over UDP, such as a file-sharing node list refresh, but the logs do not show which program sends it."
+net-061,"CTU-13, 49",80,1,not marked,left,60,"Probably people using a website that keeps refreshing itself, seen through a shared gateway, but the logs do not identify the site."
+net-062,"CTU-13, 54",443,1,"infected computer, other server",left,97,Most likely malware on pc-1000 retrying a controller or relay that refuses its connections; the exact program is unknown.
+net-063,"CTU-13, 50",443,1,not marked,left,66,"An unidentified automatic check-in to a server on Amazon's network, about every 15 minutes; it could be an ordinary app or feed polling, but nothing in the logs names the service."
+net-064,"CTU-13, 50",80,2,"infected computer, other server",left,93,"Unidentified web calls about every 5 minutes from computers that behave like infected spam-sending machines; possibly the malware's own traffic, such as check-ins or ad clicks."
+net-065,"CTU-13, 42",443,1,clean computer,closed,84,"Most likely a scheduled check by Ubuntu software on pc-0324 against Canonical's own service, spread over a group of Canonical servers; the exact program is not visible."
+net-066,"CTU-13, 42",80,1,not marked,closed,80,Most likely an open web page or browser add-on that refreshes a small item from a shared Google web service every 5 minutes; the exact service is not shown.
+net-067,"CTU-13, 43",443,1,not marked,closed,77,Most likely an open web page or Google client on pc-0385 that checks a Google service once a minute through Google's shared front-end servers.
+net-068,"CTU-13, 50",1713,1,not marked,left,62,"Keep-alives on two long-lived connections to a service shared by several computers, but I could not identify the service."
+net-069,"CTU-13, 54",80,1,"infected computer, attacker’s server",left,95,Most likely malware on pc-1000 checking in with a controller and exchanging data with it over port 80; the content was not seen.
+net-070,"CTU-13, 42",80,1,clean computer,closed,77,"Most likely a web page left open in a browser that reloads every few minutes, together with its ad, counter or content servers; the site itself is not identified."
+net-071,"CTU-13, 42",63207,1,not marked,closed,80,"Most likely BitTorrent peer-to-peer traffic (DHT, the peer lookup): the client asks known peers again about every 15 minutes, and this server is one of them."
+net-072,"CTU-13, 50",80,1,"infected computer, other server",left,88,"Unidentified, near-identical web-port calls about every 5 minutes to a Google-owned address, from a computer that behaves like an infected spam sender."
+net-073,"CTU-13, 49",135,1,"infected computer, other server",left,95,"Most likely one target of a repeating scan of port 135 (Windows RPC) by pc-0197, across many inside and outside addresses."
+net-074,"CTU-13, 54",13831,1,not marked,closed,85,"Most likely one of very many peer-to-peer connections (such as a DHT or file-sharing network) of pc-1221, kept open for a long time and logged in pieces of about an hour."
+net-075,"CTU-13, 42",80,1,not marked,closed,70,Most likely a web page left open in a browser that asks its own site for updates every 10 seconds.
+net-076,"CTU-13, 49",43117,1,not marked,closed,82,"Most likely Windows' hourly IPv6 connectivity check through Teredo (IPv6 tunnelled in UDP), with this server acting as a Teredo relay at Hurricane Electric."
+net-077,"CTU-13, 54",110,1,not marked,closed,93,A mail program on pc-1083 checking a Seznam.cz mailbox over POP3 about every 5 minutes.
+net-078,"CTU-13, 49",80,1,clean computer,left,75,"An automatic small request and small answer every 31 s on port 80, of unknown purpose; the same pattern runs to a second server."
+net-079,"CTU-13, 50",80,1,clean computer,left,72,"Unidentified small port 80 polling every 31 s that moves between two servers; possibly a self-refreshing web page or widget, but nothing in the logs shows which service it is."
+net-080,"CTU-13, 42",443,1,clean computer,closed,84,"Most likely an Ubuntu machine's scheduled check-in with a Canonical service (such as the snap store or another update/status API), spread over four Canonical addresses."
+net-081,"CTU-13, 50",443,1,not marked,left,66,"Most likely an installed program checking in every 10 minutes over ports 80 and 443, but the logs do not show which program or whose server it is."
+net-082,"CTU-13, 49",135,1,"infected computer, other server",left,95,"Most likely one target in a repeated sweep of port 135 (Windows RPC) from pc-0197 across many addresses, possibly by malware."
+net-083,"CTU-13, 49",123,1,not marked,closed,92,"Ordinary clock sync: an NTP client polling a time server about every 17 minutes, logged as groups of about four polls."
+net-084,"CTU-13, 49",42331,1,not marked,closed,88,Most likely peer-to-peer traffic (BitTorrent/DHT style): one of tens of thousands of peers that pc-0276 keeps in touch with over UDP.
+net-085,"CTU-13, 49",135,1,"infected computer, other server",left,95,"Most likely one target of a repeated sweep of port 135 (Windows RPC) run from pc-0197, probably by malware or a scanning tool."
+net-086,"CTU-13, 43",56105,1,not marked,left,70,"Most likely a peer-to-peer program re-contacting one of many peers every 15 to 16 minutes; it could be file sharing or peer-to-peer malware, and the logs do not say which."
+net-087,"CTU-13, 42",110,1,not marked,closed,74,Most likely a mail program checking a POP3 mailbox every 10 minutes at a small hosting provider.
+net-088,"CTU-13, 54",46556,1,not marked,closed,75,"Most likely small keep-alive messages between pc-1221, a very busy peer-to-peer node, and one of its many peers on a consumer internet line; the timer looks like a side effect of long UDP exchanges being logged in pieces."
+net-089,"CTU-13, 49",110,1,not marked,left,57,"Possibly a mail program checking a POP3 mailbox every 30 minutes, but nothing in the logs confirms that."
+net-090,"CTU-13, 50",80,7,"infected computer, attacker’s server",left,96,"Most likely infected computers checking in with a controller over port 80, on machines that also behave like spam bots."
+net-091,"CTU-13, 43",25,1,"infected computer, other server",left,95,"Automated, unanswered attempts to reach a mail port from one computer whose other traffic looks like a possible malware infection, perhaps a spam bot."
+net-092,"CTU-13, 42",21199,1,not marked,left,57,"Unidentified small exchanges about every 30 minutes with an address on a Polish internet provider's network, possibly a BitTorrent peer being retried, but not confirmed."
+net-093,"CTU-13, 43",443,1,clean computer,closed,84,"Most likely an Ubuntu program or service on pc-1007 polling a Canonical service every 10 minutes, spread over at least four Canonical servers."
+net-094,"CTU-13, 42",443,1,not marked,closed,87,Most likely a Facebook page or app keeping a connection open to Facebook's own servers and reopening it when it times out after about a minute.
+net-095,"CTU-13, 43",11214,1,not marked,closed,74,Most likely BitTorrent-style peer-to-peer traffic (DHT): the computer re-checks one of thousands of peers about every 15 minutes.
+net-096,"CTU-13, 50",80,1,not marked,closed,74,"Most likely a person's browser visiting a site of the Indian web portal Rediff, opening several connections at once per visit; not a timer."
+net-097,"CTU-13, 49",443,1,not marked,closed,88,"Most likely a Facebook web page or app left open, whose connection to Facebook is closed after about 60 seconds and opened again."
+net-098,"CTU-13, 54",123,1,not marked,closed,93,Ordinary NTP clock sync: pc-0497 polls this server as one of three time servers.
+net-099,"CTU-13, 43",16881,1,not marked,closed,78,Most likely BitTorrent peer-to-peer (DHT) traffic: a file-sharing program re-asking a known peer about every 16 minutes.
+net-100,"CTU-13, 54",123,1,not marked,closed,93,"Ordinary clock sync: an NTP client on pc-0688 polling three time servers in parallel, this one hosted at Amazon."
+net-101,"CTU-13, 50",80,1,not marked,closed,82,"Most likely an ad, tracking or content element of a web page that was left open in a browser and reloads itself about every 8.5 minutes."
+net-102,"CTU-13, 43",26905,1,not marked,left,60,"Most likely one peer in a peer-to-peer network, perhaps BitTorrent's peer search (DHT), but the logs don't confirm which program it is."
+net-103,"CTU-13, 43",4041,1,not marked,left,66,"Most likely one peer in a large peer-to-peer network over UDP, perhaps file sharing, but the logs do not show which program or protocol it is."
+net-104,"CTU-13, 42",61403,1,not marked,closed,86,Most likely BitTorrent peer-to-peer traffic: a torrent program on pc-0086 asks a DHT peer (the shared peer directory) again about every 15 minutes.
+net-105,"CTU-13, 42",25923,1,not marked,closed,79,Most likely BitTorrent peer lookup (DHT) over UDP: a file-sharing program on pc-0086 asks one of its many peers again about every 15 minutes.
+net-106,"CTU-13, 49",135,1,"infected computer, other server",left,95,"Most likely part of a repeating port 135 (Windows RPC) scan by pc-0197, which may be infected, rather than a controller connection to this server."
+net-107,"CTU-13, 49",3719,1,not marked,closed,77,"Most likely one long-lived peer-to-peer connection that the recorder cut into pieces of about an hour, on a computer that runs a very busy peer-to-peer node."
+net-108,"CTU-13, 49",21813,1,not marked,closed,77,"Most likely one long-lived peer-to-peer connection to another peer, cut into roughly hourly records by the logging, not a real timer."
+net-109,"CTU-13, 54",10556,1,not marked,closed,73,"Most likely ordinary peer-to-peer upkeep, such as BitTorrent DHT: small UDP keep-alives between pc-1083 and one of its many peers, on a home internet line."
+net-110,"CTU-13, 54",3414,1,not marked,closed,70,"Most likely the hourly refresh of a peer link in a peer-to-peer program, with a pattern that fits older Skype; the program name is inferred, not logged."
+net-111,"CTU-13, 50",80,1,not marked,left,62,"Probably a web page or widget that reloads every minute from a server in a Czech hosting network, but nothing in the logs identifies the site or program."
+net-112,"CTU-13, 42",443,1,not marked,closed,86,"Most likely a Facebook page or app that keeps a connection open to Facebook's own servers, lets it time out after about a minute and reconnects."
+net-113,"CTU-13, 54",25,1,"infected computer, other server",left,96,"Most likely repeated attempts to send mail directly to a Google mail server, all unanswered, from a computer that behaves like an infected spam sender or proxy."
+net-114,"CTU-13, 42",110,1,not marked,closed,93,A mail program checking a mailbox over POP3 every 10 minutes on a mail server in a Czech internet provider's network.
+net-115,"CTU-13, 54",25488,1,not marked,closed,68,Most likely a peer-to-peer program (file sharing or calling) on pc-1083 that keeps retrying a known peer which has gone offline.
+net-116,"CTU-13, 50",80,1,not marked,left,62,"Small, answered port 80 exchanges about once a minute with an unnamed server on Amazon's network; possibly page or ad telemetry, but the logs do not identify it."
+net-117,"CTU-13, 54",42524,1,not marked,closed,80,"Most likely ordinary peer-to-peer traffic (file sharing or a Skype-type network): pc-1221 is a very busy node, and server-309610 is one of its tens of thousands of peers."
+net-118,"CTU-13, 42",51413,1,not marked,closed,86,Most likely BitTorrent peer-lookup traffic (DHT): a torrent program on pc-0086 refreshing its contact with one of thousands of home-user peers.
+net-119,"CTU-13, 43",80,1,clean computer,left,80,An automatic check-in every 30 seconds with nearly constant sizes to an unidentified server; it could be a web page refreshing itself or a program reporting to a controller.
+net-120,"CTU-13, 54",25,1,"infected computer, other server",left,95,"Most likely one of many blocked or unanswered attempts by an infected computer to send mail directly to outside mail servers, repeated on a timer."
+net-121,"CTU-13, 42",443,1,clean computer,closed,86,"Most likely an Ubuntu machine's regular background check-in with a Canonical service, spread over a pool of four Canonical servers; the exact service is not visible."
+net-122,"CTU-13, 49",43235,1,not marked,closed,80,"Most likely ordinary peer-to-peer traffic (BitTorrent-like, UDP) between a very busy peer, pc-0276, and one of its many thousands of peers."
+net-123,"CTU-13, 43",110,1,not marked,closed,80,"Most likely a mail program checking a POP3 mailbox every minute, on one of two mail servers that share the load."
+net-124,"CTU-13, 50",25,7,"infected computer, other server",left,95,"Most likely automated mail sending (spam) from infected computers, retrying a mail server that never answers."
+net-125,"CTU-13, 50",25,4,"infected computer, other server",left,95,Most likely infected computers trying again and again to deliver spam to a mail server that never answers.
+net-126,"CTU-13, 50",443,3,not marked,left,77,"An unidentified scheduled job on three computers that contacts one server every minute, with almost the same exchange each time."
+net-127,"CTU-13, 43",80,1,not marked,left,60,"Unidentified; possibly a page or widget of a VK service (social network or mail) reloading every 10 minutes, but nothing in the logs confirms it."
+net-128,"CTU-13, 49",123,7,not marked,closed,95,Ordinary NTP clock sync: several computers keep polling the same outside time server.
+net-129,"CTU-13, 50",80,1,not marked,left,60,"Small scheduled uploads from pc-1299 to a pool of similar web servers, possibly antivirus (ESET-style) status or reputation reports, but nothing in the logs confirms the service."
+net-130,"CTU-13, 49",1713,3,not marked,left,58,"Long-lived client sessions to an unidentified service in a CESNET network; my best guess is a shared software licence service, but nothing in the logs confirms it."
+net-131,"CTU-13, 50",80,1,not marked,closed,77,Most likely an open web page of the Czech news publisher MAFRA that reloads a picture or live content every 10 seconds.
+net-132,"CTU-13, 50",80,1,not marked,left,62,"Unidentified: a program on several computers downloads about the same 311 KB from an unnamed web-port server every 10 minutes, possibly an updater or feed."
+net-133,"CTU-13, 50",80,6,"infected computer, other server",left,95,Most likely malware check-ins over port 80 from a group of infected computers that also seem to send spam; the logs don't prove what is in the traffic.
+net-134,"CTU-13, 50",123,1,not marked,closed,95,"Ordinary NTP clock sync: pc-1109 polls a public time server about every 1024 seconds, a standard NTP interval."
+net-135,"CTU-13, 49",81,1,"infected computer, attacker’s server",left,95,"Unidentified, roughly hourly check-ins with small answers from a single computer to a server on odd port 81, possibly malware contacting a controller."
+net-136,"CTU-13, 43",10200,1,not marked,left,60,"Most likely one peer of a peer-to-peer network being asked again about every 15 minutes, as file-sharing programs do, but the program is not identified and some malware works the same way."
+net-137,"CTU-13, 50",80,1,not marked,closed,80,"Most likely a small ad, counter or tracking element, loaded each time an open web page reloads itself about once a minute."
+net-138,"CTU-13, 54",34058,1,not marked,left,66,"Most likely peer-to-peer traffic: pc-1221 looks like a very busy node (perhaps a Skype-like relay) and this server is one of its many peers, but the program could not be identified."
+net-139,"CTU-13, 49",995,1,not marked,closed,82,"Most likely a mail program checking a mailbox over encrypted POP3 (port 995) every 5 minutes, on a server in the German research network."
+net-140,"CTU-13, 49",123,8,not marked,closed,93,"Ordinary NTP clock sync: several computers poll a time server at a Czech network provider, and the polls are logged as roughly hour-long UDP flows."
+net-141,"CTU-13, 54",123,6,not marked,closed,93,"Ordinary NTP clock sync: several computers poll the same public time server, along with other time servers."
+net-142,"CTU-13, 43",443,1,clean computer,closed,82,"Most likely an Ubuntu or Canonical software client (updates, store or status check) polling Canonical's own load-balanced servers every 10 minutes."
+net-143,"CTU-13, 42",28453,1,not marked,closed,84,"Most likely BitTorrent peer-finding traffic (DHT over UDP): pc-0086 asks this peer, like many others, the same small question about every 15 minutes."
+net-144,"CTU-13, 42",80,1,not marked,closed,84,"Most likely one part (such as an ad, tracker or embedded content) of a web page left open in a browser that reloads itself about every 8 min 22 s."
+net-145,"CTU-13, 49",5222,1,not marked,closed,90,Most likely an XMPP (Jabber) chat client that stays logged in to a chat server; the 1-hour timer comes from the recorder cutting one long connection into hourly pieces.
+net-146,"CTU-13, 42",1170,1,not marked,closed,86,Most likely BitTorrent peer-to-peer (DHT) upkeep: the computer re-checks one of thousands of peers about every 15 minutes.
+net-147,"CTU-13, 54",443,1,clean computer,closed,88,Most likely an Ubuntu machine's system service (such as the snap store client) calling Canonical's pool of servers over port 443 every 10 minutes.
+net-148,"CTU-13, 54",80,1,"infected computer, other server",left,82,"Unidentified, nearly hour-long connections on port 80 from one computer to an unnamed server, reopened about every hour."
+net-149,"CTU-13, 42",5501,1,not marked,closed,86,Most likely BitTorrent peer-finding (DHT) traffic: a torrent program re-checks one of its many known peers about every 15 minutes.
+net-150,"CTU-13, 49",22,1,not marked,left,66,"Most likely one or a few long-lived sessions on the SSH port that the recording cut into roughly hourly pieces, to a server whose identity and purpose I could not find out."
+net-151,"CTU-13, 50",25,7,"infected computer, other server",left,95,Most likely infected computers running a spam program that keeps retrying a mail server that never answers.
+net-152,"CTU-13, 50",16883,1,not marked,closed,87,"Most likely BitTorrent: pc-1055 runs a file-sharing client that keeps reconnecting to another peer, a server on a Brazilian telecom network."
+net-153,"CTU-13, 42",2710,1,not marked,closed,86,"Most likely a BitTorrent client on pc-0510 checking in with a tracker, the server that hands out lists of other peers."
+net-154,"CTU-13, 49",51279,1,not marked,closed,80,"Most likely one long-lived peer-to-peer connection (file-sharing style) that the recorder cuts into pieces of up to an hour, so the timer comes from the logging, not from the program."
+net-155,"CTU-13, 49",135,1,"infected computer, other server",left,93,"Most likely one part of a repeated sweep of port 135 (Windows RPC) across many addresses by pc-0197, which may be infected."
+net-156,"CTU-13, 50",443,1,not marked,closed,71,"Most likely a program on pc-0108 that polls a Google web service once a minute, moving between several shared Google addresses."
+net-157,"CTU-13, 42",80,1,not marked,left,58,"Probably a script or feed/search checker on pc-0370 that fetches a fixed list of pages from an ordinary website about once an hour, but the logs don't confirm the site or the program."
+net-158,"CTU-13, 54",80,1,not marked,left,66,"Probably a scheduled job on a server that makes one small request every 10 minutes, but what it asks for and from whom could not be found out."
+net-159,"CTU-13, 42",80,1,clean computer,closed,79,Most likely an ad or tracking request made by a web page that reloads itself in an open browser tab every few minutes.
+net-160,"CTU-13, 42",80,1,"infected computer, other server",left,85,"Small, near-identical exchanges on port 80 about every 5 minutes with a server I could not identify, from a computer that also shows other suspicious traffic."
+net-161,"CTU-13, 43",25,1,"infected computer, other server",left,96,"Repeated failed attempts to reach a mail port, most likely from an infected computer testing or trying to send mail; the exact program is unknown."
+net-162,"CTU-13, 54",123,9,not marked,closed,96,Ordinary NTP clock sync by nine computers with a time server in the network of CESNET.
+net-163,"CTU-13, 50",80,1,not marked,left,66,"Small, regular exchanges on port 80 with an unidentified server at Amazon; possibly a web page refreshing itself or an ad or tracking call, but I could not confirm that."
+net-164,"CTU-13, 43",21,1,not marked,left,82,"An automated job on pc-0363 that seems to log in to an FTP server every 6 minutes and move a small file or listing, then calls a second unknown server; its purpose is not known."
+net-165,"CTU-13, 49",41246,1,not marked,closed,84,"Peer-to-peer traffic (BitTorrent-like): pc-0276 is a very busy public node, and this server is one of its tens of thousands of peers."
+net-166,"CTU-13, 43",55151,1,not marked,left,60,"Most likely peer-to-peer upkeep over UDP, such as a file-sharing peer table being refreshed, but the logs do not show which program it is, and a peer-to-peer bot could look the same."
+net-167,"CTU-13, 50",443,1,not marked,left,72,An unidentified program on pc-0973 tries a Google-owned address every 15 minutes and never gets an answer; possibly a blocked update check or similar.
+net-168,"CTU-13, 54",12350,1,not marked,closed,73,"Most likely old peer-to-peer Skype: one long-lived connection from a busy Skype node to a Skype server, cut into hourly pieces by the recording, not a real hourly timer."
+net-169,"CTU-13, 43",443,1,not marked,closed,88,"Most likely a browser or app on pc-1017 refreshing Google web services, opening several parallel connections to a shared Google front-end server each time."
+net-170,"CTU-13, 49",27017,1,clean computer,closed,91,"Most likely the Steam game client holding one long login session to a Steam connection server, which the recording cut into one-hour pieces."
+net-171,"CTU-13, 50",80,1,not marked,left,60,"Unidentified small uploads on port 80 to a pool of similar servers, about every 65 minutes; possibly security-software (such as ESET) telemetry, but nothing in the logs confirms that."
+net-172,"CTU-13, 42",51413,1,not marked,closed,87,Most likely BitTorrent peer-to-peer upkeep (DHT): a torrent program re-asking a known peer about every 15 minutes.
+net-173,"CTU-13, 42",80,4,not marked,left,60,"Unidentified small, timed exchanges on port 80; possibly a feed reader or mail/browser add-on polling a Czech website, but no log confirms it."
+net-174,"CTU-13, 54",43036,1,not marked,closed,77,"Most likely peer-to-peer traffic: pc-1221 is a very busy node in a large peer network, and this server and port is one of its many peers."
+net-175,"CTU-13, 50",25,3,"infected computer, other server",left,95,"Repeated failed attempts to reach an outside mail server, most likely automated spam or a mail connectivity test by a group of infected computers."
+net-176,"CTU-13, 50",80,1,not marked,left,72,"Unidentified small, near-identical exchanges every 10.5 s on port 80, possibly a web page reloading itself in a browser, but nothing in the logs confirms that."
+net-177,"CTU-13, 42",19777,1,not marked,closed,88,Most likely BitTorrent peer lookups (DHT): a file-sharing program on pc-0086 asks one of its many peers for a torrent about every 15 minutes.
+net-178,"CTU-13, 43",25496,1,not marked,closed,77,Most likely BitTorrent peer-to-peer traffic (DHT): the PC's torrent program re-asks a known peer about every 15 minutes.
+net-179,"CTU-13, 50",80,1,not marked,left,72,"Probably a scheduled job on a server fetching or checking a small web page every 10 minutes, but its purpose could not be identified."
+net-180,"CTU-13, 43",80,1,not marked,left,74,"Probably an automated page fetcher or scraper that cycles through four web servers, but the logs do not identify the program or the server."
+net-181,"CTU-13, 43",80,2,not marked,left,57,"Not identified; it could be a Google ad or statistics request from a web page that reloads every 2 minutes, but no name or web request confirms this."
+net-182,"CTU-13, 54",443,1,clean computer,closed,80,"Most likely one long-lived, mostly idle connection from an Ubuntu service to Canonical, such as a push or notification channel, which the recording cuts into hourly pieces."
+net-183,"CTU-13, 50",80,1,"infected computer, other server",left,90,"Small, regular web-port calls to an unidentified server from a computer that behaves as if infected (mail sending, IRC-port attempts, odd high port); possibly bot check-in or automated ad/click traffic."
+net-184,"CTU-13, 54",123,4,not marked,closed,96,"Ordinary NTP clock sync with a time server in the network of CESNET, polled about every 1,024 seconds."
+net-185,"CTU-13, 42",443,1,clean computer,closed,86,"Most likely an Ubuntu machine's regular 10-minute check-in with a Canonical service, spread over a pool of Canonical servers."
+net-186,"CTU-13, 42",6881,1,not marked,closed,86,"Most likely BitTorrent: a file-sharing program behind pc-0356 keeps retrying one peer, on what looks like a home or business line in Telecom Italia's network."
+net-187,"CTU-13, 50",443,1,not marked,left,66,"An unidentified program polling one server on port 443 every 10 minutes; it could be a mail, feed or page refresh at a UK academic host, but nothing in the logs confirms that."
+net-188,"CTU-13, 43",80,1,not marked,left,75,An unidentified automatic job sending about 3 KB every 12 minutes to a server at a Czech provider; the logs do not show which program or service it is.
+net-189,"CTU-13, 50",80,1,not marked,left,70,"Unidentified: a 10-minute timer from pc-0442 that opens port 80 and port 443 to the same server together, possibly a program's check-in or a self-refreshing web page."
+net-190,"CTU-13, 50",443,1,"infected computer, other server",left,95,Probably an infected computer retrying and then holding a long control-style connection on port 443; the exact protocol is not identified.
+net-191,"CTU-13, 43",993,1,not marked,closed,88,"Most likely a mail program on pc-0461 that checks a mailbox at a Czech hosting company over IMAPS, in the same rounds as a mailbox on the internal mail server."
+net-192,"CTU-13, 54",123,1,not marked,closed,90,"Ordinary clock sync (NTP): pc-1142 polls this server as one of three time servers, probably from a public pool."
+net-193,"CTU-13, 49",123,1,not marked,closed,94,Ordinary NTP clock sync: a time client polling a public time server on a university network about every 1024 seconds.
+net-194,"CTU-13, 43",51413,1,not marked,closed,79,Most likely BitTorrent peer-to-peer (DHT) traffic: a torrent client periodically retries a peer that no longer answers.
+net-195,"CTU-13, 42",443,1,not marked,left,66,A scheduled 15-minute check-in or page refresh to an unidentified server on port 443; the logs do not show which service it is.
+net-196,"CTU-13, 43",59452,1,not marked,left,66,"Most likely peer-to-peer traffic, a computer re-checking a known peer that no longer answers; the logs don't show whether it is ordinary file sharing or a peer-to-peer bot."
+net-197,"CTU-13, 50",443,1,not marked,left,57,"Possibly a mail or calendar program checking a Google service every 10 minutes, but no name in the logs confirms it."
+net-198,"CTU-13, 43",80,1,not marked,left,72,An unidentified program or open web page on pc-0565 that polls one server every 15 seconds; the logs do not show which.
+net-199,"CTU-13, 49",80,1,not marked,left,62,"Unidentified short exchanges on port 80 about every 2 minutes, in bursts; possibly a self-reloading web page or ad, but nothing confirms that."
+net-200,"CTU-13, 42",4664,1,not marked,closed,85,Most likely BitTorrent peer lookup traffic (DHT): a file-sharing program asks a known peer on a home connection again about every 15 minutes.
+net-201,"CTU-13, 42",3923,1,not marked,left,70,"Unidentified, repeated small exchanges with one outside server on an unusual port; possibly file-sharing (BitTorrent) peer traffic, but the logs do not confirm it."
+net-202,"CTU-13, 43",80,1,not marked,left,57,"Unidentified small, regular exchanges on port 80; possibly ads or tracking on a page that reloads itself, but the logs do not confirm it."
+net-203,"CTU-13, 54",62842,1,not marked,closed,85,"Most likely one peer link of a busy peer-to-peer node: a nearly always open UDP link that the log cuts into pieces of about an hour, so it is not a real hourly timer."
+net-204,"CTU-13, 43",443,1,clean computer,closed,82,"Most likely an Ubuntu machine's scheduled check-in with a Canonical service, such as the snap store, spread over a pool of four Canonical servers."
+net-205,"CTU-13, 42",80,1,not marked,closed,76,Most likely one part (such as an ad picture or script) of a web page or in-app ad panel that reloads about every 15 minutes.
+net-206,"CTU-13, 50",995,3,not marked,closed,95,Mail programs checking Seznam.cz mailboxes over encrypted POP3 (port 995) every 3 or 10 minutes.
+net-207,"CTU-13, 49",3544,1,not marked,closed,87,"Most likely Windows Teredo (IPv6 tunnelled over UDP): pc-1502 uses a Microsoft Teredo server to set up contact with an IPv6 host, once an hour."
+net-208,"CTU-13, 49",123,1,not marked,closed,88,"Ordinary NTP clock sync: one small packet each way about every 17 minutes, grouped by the logger into longer connections."
+net-209,"CTU-13, 50",80,1,"infected computer, other server",left,85,"Unidentified, identical small port 80 exchanges with a server on an Akamai network, made by a computer that behaves as if it is infected and sending spam."
+net-210,"CTU-13, 43",80,2,not marked,left,56,"Probably ad, tracking or widget content on web pages that reload by themselves, but the logs do not show which service it is."
+net-211,"CTU-13, 54",123,9,not marked,closed,94,"Ordinary NTP clock sync: several computers poll the same outside time server, which answers them."
+net-212,"CTU-13, 50",80,1,not marked,closed,80,Most likely an open web page or widget from the Norwegian broadcaster NRK (perhaps its weather service) that refreshes every 30 minutes.
+net-213,"CTU-13, 54",443,1,clean computer,closed,85,Most likely an Ubuntu service on pc-1226 (such as the snap store client) checking in with Canonical's own servers every 10 minutes and rotating between them.
+net-214,"CTU-13, 54",34048,1,not marked,closed,86,"Peer-to-peer traffic, most likely BitTorrent-style file sharing: pc-1221 is a very busy node, and this server looks like one or more home users behind a shared provider address."
+net-215,"CTU-13, 42",80,1,not marked,left,60,"Not identified; possibly an open web page or widget of a VK service that refreshes every minute, but no name or web request confirms it."
+net-216,"CTU-13, 43",80,1,not marked,left,57,"Probably a program or web page that refreshes content every 4 minutes from a pool of servers in VK's network, but the logs do not show which service it is."
+net-217,"CTU-13, 42",445,1,not marked,left,66,"Repeated file-sharing (SMB) attempts to an outside server that never answers, possibly a visiting Windows laptop looking for its home organisation's domain controller, but this is not confirmed."
+net-218,"CTU-13, 54",123,2,not marked,closed,86,"Clock sync (NTP) clients that keep polling a time server which no longer answers, probably one picked from a public pool."
+net-219,"CTU-13, 43",80,1,not marked,closed,88,"Most likely a Twitter widget or button on an open web page (or a Twitter client) that refreshes every 3 minutes, spread over several of Twitter's own servers."
+net-220,"CTU-13, 49",5222,2,1 × clean computer; 1 × not marked,closed,88,"Most likely long-lived chat or push connections (XMPP) to Google's messaging service, which the recording splits into pieces of about an hour."
+net-221,"CTU-13, 49",80,1,clean computer,closed,75,Most likely a web page open in a browser that refreshes a small piece of content every 10 seconds; the site itself has no name in these logs.
+net-222,"CTU-13, 42",80,1,clean computer,left,88,"An unidentified automatic check-in over port 80 that seems to move between two servers, with this one used for about an hour."
+net-223,"CTU-13, 54",49986,1,not marked,closed,76,"Most likely one long-lived peer-to-peer UDP session with a peer on an internet provider's network, cut into roughly hourly log records; pc-1221 acts as a very busy peer-to-peer node."
+net-224,"CTU-13, 43",42476,1,not marked,left,66,Most likely one peer in a large peer-to-peer network that pc-0284 has joined; the logs do not show whether it is ordinary file sharing (such as BitTorrent) or a peer-to-peer botnet.
+net-225,"CTU-13, 50",80,1,not marked,left,72,"Unidentified, nearly identical exchanges once a minute on port 80; it could be a self-refreshing web page or a program checking in with a controller."
+net-226,"CTU-13, 43",44786,1,not marked,left,62,"Probably one peer in a peer-to-peer network over UDP: a file-sharing program would fit, but so would a peer-to-peer bot, and the logs don't say which."
+net-227,"CTU-13, 54",110,2,not marked,closed,93,Mail programs checking Seznam.cz mailboxes over POP3 about every 5 minutes.
+net-228,"CTU-13, 50",6881,1,not marked,closed,88,"BitTorrent file sharing: the client on pc-1055 keeps retrying one peer on a home internet line, and the peer drops each connection after a short exchange."
+net-229,"CTU-13, 49",34060,1,not marked,closed,72,"Most likely peer-to-peer file sharing traffic (BitTorrent-like, with small UDP messages to a set of peers once an hour), not a controller; the exact program is inferred from the pattern."
+net-230,"CTU-13, 42",80,1,not marked,left,80,"Unidentified small, near-identical exchanges on port 80, repeated every 5 to 8 minutes by one computer; it could be a check-in by a controlled program or a harmless page or status poll."
+net-231,"CTU-13, 42",6881,1,not marked,closed,82,Most likely BitTorrent: a file-sharing client on or behind pc-0356 keeps retrying one peer on the usual BitTorrent port 6881.
+net-232,"CTU-13, 42",51413,1,not marked,closed,86,"Most likely BitTorrent peer-to-peer (DHT) traffic: the computer keeps retrying one peer, now silent, among thousands."
+net-233,"CTU-13, 43",993,1,not marked,left,80,"Unidentified automatic connection attempts, every 2 minutes, to a mail port (993, IMAP over TLS) on a server that never answers; possibly a mail program with a dead server, but unconfirmed."
+net-234,"CTU-13, 54",80,1,not marked,left,57,"Probably a web page or browser add-on refreshing something from a shared Google server every 2 minutes, but the logs do not identify the service or the program."
+net-235,"CTU-13, 49",135,1,"infected computer, other server",left,95,"Most likely one target in a repeated sweep of port 135 (Windows RPC) by pc-0197, which may be infected."
+net-236,"CTU-13, 54",123,1,not marked,closed,93,"Ordinary NTP clock sync from one computer to a time server in the German research network, about every 10 minutes."
+net-237,"CTU-13, 49",80,1,not marked,left,60,"Probably an hourly scheduled check for software or data updates against mirror servers, but no name or web request confirms it."
+net-238,"CTU-13, 54",17049,1,not marked,closed,77,"Most likely one long-lived peer connection of a busy peer-to-peer program on pc-1221, with the hourly rhythm coming from how long flows are cut into records of about an hour."
+net-239,"CTU-13, 42",23592,1,not marked,closed,84,"Most likely BitTorrent DHT upkeep: a file-sharing program on pc-0086 re-contacting one of its many peers, here on a home internet line, about every 15 minutes."
+net-240,"CTU-13, 54",123,2,not marked,closed,95,Ordinary NTP clock sync with a time server in Canonical's (Ubuntu's) network.
+net-241,"CTU-13, 49",123,1,not marked,closed,90,"Ordinary clock sync (NTP): a time client on pc-1702 polling three time servers in parallel, this server being one of them."
+net-242,"CTU-13, 43",25,1,"infected computer, other server",left,95,"Repeated, never answered attempts to reach a mail port, most likely from a computer running spam or proxy-abuse software."
+net-243,"CTU-13, 54",161,1,not marked,closed,88,"Most likely a monitoring server (Nagios style) polling an outside device, such as a provider's router, by SNMP every 5 minutes."
+net-244,"CTU-13, 43",16001,1,not marked,closed,74,Most likely peer-to-peer file sharing upkeep (BitTorrent DHT style): the computer re-checks a known peer about every 15 minutes over UDP.
+net-245,"CTU-13, 50",443,1,not marked,closed,85,Most likely a browser page or app reconnecting to Facebook over HTTPS each time a connection of about one minute ends.
+net-246,"CTU-13, 50",80,1,not marked,left,66,"A one-minute poll of a rented server on port 80 that returns nearly the same 20 KB each time; it could be a reloading web page or widget, but I could not identify it."
+net-247,"CTU-13, 42",27101,1,not marked,closed,80,Most likely BitTorrent peer lookup traffic (DHT over UDP): pc-0086 re-asks one of its many known peers about every 15 minutes.
+net-248,"CTU-13, 42",123,2,not marked,closed,77,Most likely ordinary clock sync (NTP): both computers keep polling a configured time server that no longer answers.
+net-249,"CTU-13, 43",443,1,not marked,left,62,An unidentified program on pc-0385 polls what looks like a shared Google web front end about once a minute; which service or program it is could not be found out.
+net-250,"CTU-13, 54",4070,1,not marked,closed,85,"Most likely peer-to-peer traffic: pc-1221 looks like a busy file-sharing or similar P2P node, and this server is one of its many peers."
+net-251,"CTU-13, 49",80,1,not marked,left,58,"Probably a program or open web page on pc-1629 refreshing something from a shared web server every 30 minutes, but no log names the server or the content."
+net-252,"CTU-13, 43",80,1,"infected computer, other server",left,85,"Unidentified web-port traffic to an unnamed server about every 5 minutes, from a computer that shows other strong signs of infection; it could also be a self-refreshing page or ad."
+net-253,"CTU-13, 43",23081,1,not marked,left,70,Probably regular upkeep between members of a peer-to-peer network over UDP; the logs don't show whether that is file sharing or a peer-to-peer botnet.
+net-254,"CTU-13, 43",50462,1,not marked,closed,70,"Most likely peer-to-peer upkeep, such as a BitTorrent client's DHT checking a known peer about every 15 minutes; this is inferred from the pattern, not from a name or the content."
+net-255,"CTU-13, 49",135,1,"infected computer, other server",left,93,"Most likely a repeating automated probe of port 135 (Windows RPC) across many machines, inside and outside, from a computer that may be compromised."
+net-256,"CTU-13, 49",135,1,"infected computer, other server",left,93,Most likely one target of a repeated port 135 (Windows RPC) sweep by pc-0197 against many inside and outside addresses. The logs do not show which program does it.
+net-257,"CTU-13, 54",443,1,clean computer,closed,80,"Most likely an Ubuntu machine's background service (such as the snap store client) checking in with Canonical every 10 minutes, spread over several Canonical servers."
+net-258,"CTU-13, 42",80,1,not marked,left,80,"An unidentified program checks in with an unnamed server every 5 minutes, sending and receiving almost the same small amount each time."
+net-259,"CTU-13, 54",80,1,not marked,closed,75,Most likely one part (such as an ad or tracker) of a web page left open that reloads itself about every 15 minutes.
+net-260,"CTU-13, 49",5938,1,not marked,left,62,"Probably one long-lived TeamViewer remote-access session kept open by keepalives, but the logs do not confirm the program or who approved it."
+net-261,"CTU-13, 54",35188,1,not marked,closed,76,"Most likely one long-lived peer-to-peer connection from a very busy P2P node, which the recorder cuts into pieces of about an hour, so the timer is not real."
+net-262,"CTU-13, 54",25,1,"infected computer, other server",left,97,"Repeated, unanswered attempts to reach a mail server, most likely from a computer infected with a spam-sending bot."
+net-263,"CTU-13, 50",443,1,not marked,closed,85,Most likely ordinary web traffic to Facebook: a page or embedded widget reopening an HTTPS connection each time the previous one is dropped after about 60 seconds.
+net-264,"CTU-13, 49",443,1,clean computer,left,82,"Unidentified, nearly continuous connection from one computer to a server in M247's network; the hourly timer may just be one long session cut into hourly log records, but what it carries is unknown."
+net-265,"CTU-13, 49",993,2,not marked,closed,93,"Mail programs checking mailboxes over encrypted IMAP, most likely at Google's mail service (Gmail)."
+net-266,"CTU-13, 42",443,1,clean computer,left,56,"Possibly an instant-messaging client (ICQ/AIM style) holding long sessions and reconnecting when they drop, but nothing in the logs confirms who runs the server."
+net-267,"CTU-13, 42",12860,1,not marked,closed,85,"Most likely BitTorrent DHT upkeep: a file-sharing program on pc-0086 regularly asks known peers for other peers, and this server is one of them."
+net-268,"CTU-13, 49",7469,1,not marked,closed,74,"Most likely a busy public peer-to-peer node (BitTorrent-like, exact program not confirmed) retrying one unreachable peer about once an hour."
+net-269,"CTU-13, 50",80,1,not marked,left,62,"An unidentified small exchange on port 80 every 30 minutes, possibly a web page or app refreshing a counter or ad, but nothing in the logs confirms that."
+net-270,"CTU-13, 43",59039,1,not marked,left,66,"Small, fixed-size UDP exchanges with a peer in a peer-to-peer network; this could be ordinary file sharing or a peer-to-peer botnet, and the logs do not say which."
+net-271,"CTU-13, 42",80,1,not marked,left,60,"Probably an ad or visitor counter on a web page that reloads every minute, but no log names the service, so this is not confirmed."
+net-272,"CTU-13, 49",3389,1,"infected computer, attacker’s server",left,93,"Unidentified, regular check-in from one computer to a hosted server on the remote desktop port; the pattern fits a controller connection, but the logs do not prove it."
+net-273,"CTU-13, 42",41207,1,not marked,closed,84,Most likely BitTorrent peer-finding (DHT) traffic: a torrent program on pc-0086 re-contacting one of its many known peers about every 15 minutes.
+net-274,"CTU-13, 54",80,1,clean computer,left,82,An unidentified program on pc-1226 that sends a near-identical small request to port 80 on this server every 31 seconds and gets a small answer; it could be a poller or a controller check-in.
+net-275,"CTU-13, 49",28450,1,not marked,closed,80,"Most likely one long-lived peer connection of a busy peer-to-peer node, which the recording cuts into pieces of about an hour, so it only looks like a timer."
+net-276,"CTU-13, 42",50568,1,not marked,closed,84,Most likely BitTorrent DHT (peer-to-peer) traffic: pc-0086 re-checks a known peer about every 15 minutes.
+net-277,"CTU-13, 49",123,21,not marked,closed,94,"Ordinary NTP clock sync: many computers poll the same time server, alongside two other time servers each, and the logs cut the polling into flows of about an hour."
+net-278,"CTU-13, 50",80,1,not marked,left,57,"Probably an open web page or app refreshing itself against a VK/Mail.ru service, but no name or web request in the logs confirms it."
+net-279,"CTU-13, 43",80,1,not marked,left,60,"Small web-port exchanges of nearly the same size, on whole-minute steps; possibly an ad or tracking request from a reloading web page, but this is not confirmed."
+net-280,"CTU-13, 54",48004,1,not marked,closed,85,"Most likely one long-lived peer-to-peer connection from a very busy P2P node to another peer, cut into roughly hourly log entries by the recorder, not a real timer."
+net-281,"CTU-13, 54",81,2,1 × clean computer; 1 × not marked,left,72,An unidentified small hourly check-in from a program on several computers to a server in an Amazon network on the unusual port 81.
+net-282,"CTU-13, 49",123,1,not marked,closed,92,Ordinary clock sync: an NTP client on pc-1652 polling this server as one of three time sources.
+net-283,"CTU-13, 49",36554,1,not marked,left,62,"Most likely a peer-to-peer program on pc-0276 retrying a peer that never answers, but the logs don't show which program or whether it is wanted."
+net-284,"CTU-13, 43",110,1,not marked,closed,76,"Most likely a mail program fetching a POP3 mailbox at a Czech provider every 10 minutes, behind a computer that seems to carry many users' traffic."
+net-285,"CTU-13, 54",80,1,not marked,closed,72,"Most likely an ad, tracking or content request made by a web page left open that reloads itself about every 15 minutes."
+net-286,"CTU-13, 42",12800,1,not marked,closed,86,Most likely BitTorrent peer-to-peer upkeep (DHT): pc-0086 re-checks a known peer on a home internet line about every 15 minutes.
+net-287,"CTU-13, 49",123,1,not marked,closed,93,"Ordinary clock sync (NTP): a web server polling one of three time servers, with the hourly rhythm coming from how long flows are logged."
+net-288,"CTU-13, 49",135,1,"infected computer, other server",left,95,Most likely one target in a repeated sweep of port 135 (Windows RPC) that pc-0197 runs against many machines inside and outside the network.
+net-289,"CTU-13, 54",31274,1,not marked,closed,70,Most likely a peer-to-peer file-sharing client (BitTorrent style) on pc-1083 reconnecting to a known peer every 30 minutes.
+net-290,"CTU-13, 43",80,1,not marked,closed,82,"Most likely ordinary web page loading: bursts of small objects fetched from a shared web or content delivery server, not a timer."
+net-291,"CTU-13, 54",33033,1,not marked,closed,73,"Most likely old peer-to-peer Skype: pc-1221 acts as a relay node (supernode) and keeps in touch with a Skype network node on UDP 33033, a port known from old Skype."
+net-292,"CTU-13, 49",443,1,not marked,closed,84,Most likely a Facebook or Messenger client that keeps a long session open and retries every 5 s when its connection is poor.
+net-293,"CTU-13, 42",995,1,not marked,closed,82,"Most likely a mail program checking a mailbox over encrypted POP3 every 5 minutes, at a server in the German research network."
+net-294,"CTU-13, 54",5222,1,clean computer,closed,88,"Most likely Google's chat and push service (XMPP): one connection held open and logged in pieces of about an hour, not a program calling in on a timer."
+net-295,"CTU-13, 49",123,2,not marked,closed,96,"Ordinary clock sync (NTP) with a public time server in the network of NIST, the US standards institute."
+net-296,"CTU-13, 42",80,1,not marked,left,55,"Possibly an open web page that refreshes itself every 30 to 60 seconds, but nothing in the logs identifies the site or service."
+net-297,"CTU-13, 54",44119,1,not marked,closed,70,"Most likely one of very many peer-to-peer sessions of a busy peer-to-peer node on pc-1221, possibly a Skype-type supernode; the hourly timer looks like long sessions being cut into log entries of up to one hour."
+net-298,"CTU-13, 54",80,1,not marked,closed,76,"Most likely an open web page, or an element in it, reloading every 30 minutes from a shared web or content server; this is inferred from the traffic pattern, not confirmed by a name."
+net-299,"CTU-13, 49",135,1,"infected computer, other server",left,95,"Most likely one target of a repeating scan for Windows RPC (port 135) by pc-0197, which looks infected."
+net-300,"CTU-13, 42",51536,1,not marked,left,66,"Unidentified two-way traffic about every 30 minutes to a high port; it may be a BitTorrent peer reconnecting, but the logs do not confirm that."
+net-301,"CTU-13, 42",80,1,not marked,left,66,"Unidentified polling of one server on port 80 every 15 seconds; it could be a web page that refreshes itself, but nothing in the logs confirms that."
+net-302,"CTU-13, 54",993,1,not marked,closed,95,"Most likely a mail program keeping an IMAP mailbox connection open to Google's mail service, with the long connection recorded in one-hour slices."
+net-303,"CTU-13, 42",80,1,not marked,closed,77,"Most likely an open web page that reloads part of itself, such as ads or counters, once a minute from several Czech web servers."
+net-304,"CTU-13, 54",1713,2,not marked,left,62,"Probably long-lived connections with small keep-alive traffic to a shared application server in the CESNET network, but the application could not be identified."
+net-305,"CTU-13, 54",33218,1,not marked,closed,72,"Most likely routine keep-alive traffic between a very busy peer-to-peer node (pc-1221) and one of its many thousands of peers, here on a consumer internet line."
+net-306,"CTU-13, 50",80,1,not marked,closed,77,"Most likely a web page or program reloading every 2 minutes and fetching the same small content from Google's shared web front ends (for example ads or statistics); the exact service is inferred, not seen."
+net-307,"CTU-13, 54",43004,1,not marked,closed,70,"Most likely ordinary peer-to-peer traffic from a very busy node (file sharing or a similar peer network), where a long-lived UDP flow is logged in pieces of up to about an hour, so it only looks like a timer."
+net-308,"CTU-13, 50",80,1,not marked,closed,74,Most likely an open web page or ad-showing program that reloads every 4 minutes and fetches content such as banners from several web servers at once.
+net-309,"CTU-13, 50",80,10,"infected computer, other server",left,97,Most likely infected computers (spam-sending botnet) checking in with a controller over port 80 about every 5 minutes.
+net-310,"CTU-13, 50",110,2,not marked,closed,77,"Most likely mail programs checking mailboxes over POP3, probably encrypted, at a mail provider that spreads its users over two servers."
+net-311,"CTU-13, 49",443,1,not marked,closed,90,Most likely open Facebook pages keeping a chat or notification connection alive (long polling) over port 443.
+net-312,"CTU-13, 49",427,1,not marked,left,66,"Unanswered, repeated one-way UDP to port 427, possibly leftover service-discovery (SLP) or NetWare-style traffic, but this is not confirmed."
+net-313,"CTU-13, 49",161,1,not marked,closed,86,"Most likely a monitoring server polling an outside network device, such as the provider's router, by SNMP every 5 minutes."
+net-314,"CTU-13, 50",80,1,not marked,left,80,"Unidentified automated check-in on port 80, in bursts of calls about a minute apart with nearly fixed sizes, from what may be a shared gateway address."
+net-315,"CTU-13, 50",443,1,not marked,left,66,"An unidentified program on pc-0085 polls an Opera-owned address on port 443 about once a minute; it may be an Opera browser feature, but the logs don't confirm that."
+net-316,"CTU-13, 43",443,1,not marked,left,60,"Probably a Microsoft desktop program (perhaps a chat or sync client) checking in every 30 minutes, but no log confirms which service it is."
+net-317,"CTU-13, 54",123,1,not marked,closed,93,Ordinary NTP clock sync by a time daemon that uses several time servers and slows its polling as the clock settles.
+net-318,"CTU-13, 54",80,1,"infected computer, other server",left,82,Unidentified port 80 traffic about every 5 minutes from a computer that behaves as if infected; the server itself may be an ordinary shared web server or cache.
+net-319,"CTU-13, 43",443,1,not marked,left,60,"Possibly a web page or ad/tracking element that reloads every 10 minutes, but the logs do not identify the server or service."
+net-320,"CTU-13, 50",80,1,not marked,closed,78,"Most likely an open web page that reloads itself every minute and fetches a small ad, counter or similar item from this shared Czech web server."
+net-321,"CTU-13, 43",80,1,not marked,left,60,"Not identified; it may be a script on an open web page (shop, chat or live content) polling every 3 seconds, but no name or web request confirms that."
+net-322,"CTU-13, 42",443,1,clean computer,closed,80,"Most likely ordinary encrypted web traffic to a shared Google front-end server, opened in small parallel bursts by a scheduled job or a reloading page."
+net-323,"CTU-13, 43",80,1,not marked,left,66,"An unidentified program checking in every 10 minutes with a server in VK's network, possibly a VK/Mail.ru client, but nothing in the logs confirms that."
+net-324,"CTU-13, 50",995,2,not marked,closed,94,Mail programs checking Gmail mailboxes over encrypted POP3 (port 995) every 10 or 15 minutes.
+net-325,"CTU-13, 50",30031,1,not marked,left,80,"Unidentified small, scheduled exchanges with one address in a Czech Vodafone network on an unusual port; the service could not be determined."
+net-326,"CTU-13, 50",8080,1,not marked,left,66,An unidentified program or open web page on pc-0424 polls a server on port 8080 about once a minute; the service behind it could not be identified.
+net-327,"CTU-13, 42",80,1,not marked,left,57,"Probably a counter, ad or refresh request from an open web page, but no log names the service, so this is unconfirmed."
+net-328,"CTU-13, 49",123,7,not marked,closed,95,Ordinary clock sync (NTP) from several computers to a time server in the network of the University Corporation for Atmospheric Research.
+net-329,"CTU-13, 50",80,2,not marked,left,77,"An unidentified automatic 5-minute call to a server in VK's network; it could be a mail, update or toolbar check, but nothing in the logs confirms that."
+net-330,"CTU-13, 42",80,1,not marked,closed,80,"Most likely an open web page that reloads every 5 minutes and loads a Google-hosted element, such as ads or statistics, from a shared pool of Google web servers."
+net-331,"CTU-13, 43",25,1,"infected computer, other server",left,96,"Most likely automated mail-sending attempts by an infected computer (spam bot behaviour), with every connection to this mail port unanswered."
+net-332,"CTU-13, 43",80,1,"infected computer, attacker’s server",left,95,"Unidentified, near-identical short check-ins to a rented server about once a minute, most likely malware calling its controller."
+net-333,"CTU-13, 42",123,1,not marked,closed,95,Ordinary NTP clock sync from pc-1121 to a time server in the University of California at Berkeley network.
+net-334,"CTU-13, 49",123,1,not marked,closed,93,"Ordinary clock sync (NTP): a time client on pc-1688 polls three time servers side by side, and this is one of them."
+net-335,"CTU-13, 49",135,1,"infected computer, other server",left,95,"Most likely part of a repeating sweep of port 135 (Windows RPC) by pc-0197 across many machines, possibly by malware that spreads."
+net-336,"CTU-13, 42",80,1,not marked,left,56,"Probably a short-lived 15-second heartbeat from an open web page (such as visitor statistics), but nothing in the logs identifies the service."
+net-337,"CTU-13, 50",80,3,"infected computer, attacker’s server",left,96,Most likely check-ins to a malware controller from a group of infected computers that also appear to send spam.
+net-338,"CTU-13, 54",123,1,not marked,closed,88,"Most likely ordinary clock sync (NTP) to a Microsoft time server, with pc-0045 probably acting as a shared exit for several devices."
+net-339,"CTU-13, 42",80,1,not marked,closed,80,Most likely an open web page reloading ads or other shared content from a web or content-cache server in the CESNET network.
+net-340,"CTU-13, 43",993,1,not marked,closed,90,A mail program checking a Google (Gmail) mailbox over encrypted IMAP about every 10 minutes.
+net-341,"CTU-13, 43",143,1,not marked,closed,82,"Most likely a mail program checking a second, externally hosted IMAP mailbox and reconnecting each time the server ends the session after about 10 minutes."
+net-342,"CTU-13, 42",80,1,not marked,left,57,"Possibly an open web page that refreshes itself about every 10 minutes and is sometimes browsed by hand, but the logs don't identify the site or service."
+net-343,"CTU-13, 49",29970,1,not marked,closed,82,"Most likely one long-lived peer session of a very busy peer-to-peer program (BitTorrent-like) on pc-0276, cut into roughly hourly records."
+net-344,"CTU-13, 43",17886,1,not marked,closed,76,"Most likely routine peer-to-peer upkeep, such as a BitTorrent client's DHT, re-asking a known peer about every 15 minutes."
+net-345,"CTU-13, 49",7337,1,not marked,closed,83,"Most likely peer-to-peer upkeep traffic (it looks like BitTorrent/DHT) between a very busy peer-to-peer node, pc-0276, and one of its many peers on a consumer internet line."
+net-346,"CTU-13, 54",123,1,not marked,closed,88,Ordinary NTP clock sync: pc-0045 polls this server about every 17-18 minutes as one of several time servers.
+net-347,"CTU-13, 54",40917,1,not marked,closed,86,"Peer-to-peer traffic, most likely BitTorrent-style file sharing: pc-1221 is a very busy peer, and server-162947 is one of its tens of thousands of partners."
+net-348,"CTU-13, 42",993,1,not marked,closed,91,Most likely a mail program on pc-0997 checking a Seznam.cz mailbox over encrypted IMAP (port 993) once a minute.
+net-349,"CTU-13, 49",34049,1,not marked,closed,80,"Most likely peer-to-peer traffic of the BitTorrent kind: pc-0276 exchanges data with one of tens of thousands of peers, and the timer is a by-product of peers being contacted again."
+net-350,"CTU-13, 43",80,1,not marked,left,66,"Probably a scheduled job on a server that fetches a small web page every 10 minutes, but the logs don't show what it asks for or from whom."
+net-351,"CTU-13, 50",123,2,not marked,closed,96,Ordinary clock sync (NTP) from two computers to a public time server run by NIST.
+net-352,"CTU-13, 50",25,3,"infected computer, other server",left,97,Most likely repeated failed attempts to reach a mail server by computers that behave like infected machines sending spam.
+net-353,"CTU-13, 50",6889,2,not marked,left,82,Two computers automatically retry a TCP service on port 6889 that never accepts them in normal use; which program does this is unknown.
+net-354,"CTU-13, 54",6600,1,not marked,closed,77,"Most likely one long-lived peer-to-peer link from a very busy hub node (the pattern resembles an old Skype supernode), which the log cuts into pieces of about an hour."
+net-355,"CTU-13, 43",443,1,not marked,left,58,"Probably a scheduled job polling a web service on Google's network every 5 minutes, but the logs do not show which service or program."
+net-356,"CTU-13, 43",61439,1,not marked,closed,74,Most likely BitTorrent peer lookups (DHT): a file-sharing program on pc-0284 repeats the same small UDP question to many home-type peers about every 15 minutes.
+net-357,"CTU-13, 43",443,1,clean computer,closed,80,"Most likely an Ubuntu machine's background service, such as the snap store or update client, checking in with a group of Canonical servers every 10 minutes."
+net-358,"CTU-13, 42",15396,1,not marked,closed,83,Most likely BitTorrent peer-to-peer (DHT) traffic: pc-0086 re-contacts one of thousands of peers about every 15 minutes over UDP.
+net-359,"CTU-13, 50",80,1,not marked,closed,87,Most likely an open web page that reloads about every 8.5 minutes and fetches ads or statistics from a shared Google web server.
+net-360,"CTU-13, 50",80,1,"infected computer, other server",left,66,"Unidentified port 80 traffic about every 5 minutes, from a computer whose other traffic looks like a spam bot; the server itself may be an ordinary shared web or content host."
+net-361,"CTU-13, 50",80,1,not marked,closed,69,Most likely a VK / Mail.ru web page or messenger that refreshes itself every 1 to 4 minutes while it is open.
+net-362,"CTU-13, 49",21390,1,not marked,closed,82,"Most likely a long-lived UDP keep-alive between two peers of a peer-to-peer network (BitTorrent-like), which the log cuts into pieces of about an hour."
+net-363,"CTU-13, 54",25,1,"infected computer, other server",left,95,"Repeated, never answered attempts to reach a mail server on port 25, most likely part of bulk mail sending by a possibly infected computer."
+net-364,"CTU-13, 50",80,1,not marked,left,60,"Unidentified one-minute polling of an Amazon-hosted server on port 80; it could be a web page or app refreshing itself, but nothing in the logs names the service."
+net-365,"CTU-13, 54",25,1,"infected computer, other server",left,95,"Most likely repeated failed attempts to send mail directly to an outside mail server, from a computer that behaves like a spam-sending infected machine."
+net-366,"CTU-13, 50",80,1,not marked,left,66,"Unidentified automatic check-in to a rented Amazon address; it could be a web page refreshing or an app polling, but nothing in the logs confirms that."
+net-367,"CTU-13, 54",35913,1,not marked,closed,86,"Most likely routine peer-to-peer upkeep traffic, of the kind BitTorrent-style file sharing uses: pc-1083 keeps in touch with one of many peers over UDP."
+net-368,"CTU-13, 50",80,5,"infected computer, attacker’s server",left,95,Most likely check-ins to a malware controller from a group of infected computers that also appear to send bulk mail; the exact protocol is unconfirmed.
+net-369,"CTU-13, 42",993,1,not marked,closed,82,"Most likely a mail program on pc-0901 checking two mailboxes over encrypted IMAP about once a minute: one on this outside hosting server, one on the internal server pc-1047."
+net-370,"CTU-13, 54",48148,1,not marked,closed,80,"Most likely one long-lived peer connection of an old-style Skype supernode on pc-1221, logged in pieces of about one hour, not a real hourly timer."
+net-371,"CTU-13, 50",80,10,"infected computer, other server",left,97,"Most likely infected computers checking in with a controller or fetching bot data every 5 minutes, alongside what looks like mail spam and IRC scanning or connection attempts."
+net-372,"CTU-13, 54",25,1,"infected computer, other server",left,95,"Most likely one of many mail delivery attempts by an infected computer, probably a spam bot, with port 25 giving no answer."
+net-373,"CTU-13, 49",81,2,1 × clean computer; 1 × not marked,left,72,An unidentified program on a few computers checks in every hour with a rented Amazon server on port 81; it could be an ordinary app or something unwanted.
+net-374,"CTU-13, 49",443,1,not marked,closed,85,Most likely an open Facebook page or app that reconnects to a Facebook server each time its idle connection times out after about a minute.
+net-375,"CTU-13, 50",80,1,clean computer,left,85,"An unidentified program on pc-0957 checks in every 31 s with a small fixed-size exchange, and switches between two unrelated servers without losing its rhythm."
+net-376,"CTU-13, 42",80,1,not marked,closed,86,"Most likely a web page left open that reloads about every 15 minutes and fetches some of its content from a shared content server; this is inferred from the pattern, not from a name."
+net-377,"CTU-13, 43",25,1,"infected computer, other server",left,95,"Repeated failed attempts to reach an outside mail port, probably by unwanted software such as a spam bot testing whether it can send mail; the program itself is not identified."
+net-378,"CTU-13, 49",49384,1,not marked,closed,76,"Most likely peer-to-peer file sharing (BitTorrent-like): one long-lived connection to a peer at a university, which the recording cuts into pieces of about an hour."
+net-379,"CTU-13, 42",24377,1,not marked,closed,90,Most likely BitTorrent peer-finding traffic (DHT over UDP): the computer re-asks one of thousands of known peers about every 15 minutes.
+net-380,"CTU-13, 49",123,1,not marked,closed,93,"Ordinary NTP clock sync: a time daemon polling a university time server about every 1024 seconds, with several polls logged as one connection."
+net-381,"CTU-13, 49",47945,1,not marked,closed,82,"Most likely one of very many peer-to-peer connections (BitTorrent-like) of a busy peer node; the hourly timer is probably long sessions being ended and reopened, not a check-in."
+net-382,"CTU-13, 54",25,1,"infected computer, other server",left,95,"Repeated failed attempts to reach a mail server, one of many port 25 targets of pc-1000, which fits a spam-sending infected computer."
+net-383,"CTU-13, 42",80,1,"infected computer, other server",left,85,"Unidentified port 80 traffic, repeated about every 5 minutes, from a computer whose other traffic looks like that of an infected machine; it could still be a page that reloads itself."
+net-384,"CTU-13, 54",80,1,"infected computer, other server",left,95,"Most likely an automated check-in to a controller by a computer that behaves like an infected, spam-sending machine; the logs do not prove what is in the calls."
+net-385,"CTU-13, 42",80,1,"infected computer, attacker’s server",left,95,"Most likely an automated check-in from an infected computer to a controller on a rented server, though the content is not visible."
+net-386,"CTU-13, 54",52799,1,not marked,closed,77,"Most likely one long-lived peer-to-peer connection that the recorder cut into roughly hourly pieces, not a program calling on a timer."
+net-387,"CTU-13, 49",443,1,not marked,closed,82,"Most likely a Facebook page or widget open in a browser behind pc-0735, reopening its HTTPS connection each time the last one ends after about a minute."
+net-388,"CTU-13, 49",80,1,not marked,closed,77,"Most likely an hourly software update check, such as a Linux package manager asking Adobe's download server whether its package list has changed; this is inferred from the pattern, not read from a name."
+net-389,"CTU-13, 42",6881,1,not marked,closed,90,Most likely BitTorrent DHT upkeep: a file-sharing program on pc-0086 regularly checks a known peer over UDP.
+net-390,"CTU-13, 54",80,1,not marked,left,58,"Probably a scheduled check-in by installed software, perhaps ESET antivirus, to a group of similar servers, but nothing in the logs confirms which service it is."

@@ -17,3 +17,4 @@ jobs:
       - run: python3 fetch.py
       - run: python3 cases.py
       - run: python3 -m unittest
+      - run: python3 -m unittest discover network
