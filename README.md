@@ -25,7 +25,7 @@ I tested the second version on two sets of recordings that I hadn’t used for t
 | **From infected computers.** All should stay open. | | | |
 | Nine small recordings | 35 | 35 | 35 |
 | A university network | 119 | 119 | 33 |
-| **From all others.** The fewer, the better. | | | |
+| **From all others.** Most are probably harmless. | | | |
 | Nine small recordings | 168 | 1 | 158 |
 | A university network | 471 | 141 | 150 |
 
