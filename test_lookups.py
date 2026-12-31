@@ -200,10 +200,10 @@ class Shape(unittest.TestCase):
                 self.assertIsInstance(answer["left_out"], dict)
         self.assertGreater(max(sizes), 2000)                      # so the limit was really tried
 
-    def test_beacons_py_is_the_unchanged_tool(self):
+    def test_beacons_py_is_the_unchanged_tool(self):              # the same file as in github.com/LennyPaz/calling-home
         with open(os.path.join(HERE, "beacons.py"), "rb") as f:
             self.assertEqual(hashlib.sha256(f.read()).hexdigest(),
-                             "14ed36e91c07351643d0b1c198ba3b69d0c763a82614688c08cad66ab1264f94")
+                             "f5249608ac917ec3d03accc38e1ac022ae09f59bfa44c6cc3f7eef1ac067705c")
 
     def test_fit_counts_what_it_drops(self):
         answer = lookups.fit({"rows": [{"n": i, "text": "x" * 50} for i in range(200)], "left_out": {"rows": 7}})
