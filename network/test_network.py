@@ -15,6 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
 
 import count
+import lookups
 import make_cases
 
 HEAD = "StartTime,Dur,Proto,SrcAddr,Sport,Dir,DstAddr,Dport,State,sTos,dTos,TotPkts,TotBytes,SrcBytes,Label\n"
@@ -93,6 +94,14 @@ class Cases(unittest.TestCase):
                     shown += f.read()
         for real in (BOT, CLEAN, ATTACKER, SHOP, "147.32.", "From-Botnet", "From-Normal", "2011"):
             self.assertNotIn(real.encode(), shown, real)
+
+    def test_a_missing_field_is_not_an_unknown_service(self):
+        case, _ = self.chosen[0]
+        with mock.patch.object(lookups, "BUILD", self.build):
+            book = lookups.Lookups(case["recording_file"])
+            answer = book.calls(case["alarms"][0]["computer"], case["server"], case["port"])
+            book.close()
+        self.assertEqual(answer["services_zeek_saw"], "this kind of recording has no such field")
 
     def test_calls_from_outside_raise_no_alert(self):
         self.assertNotIn("9.9.9.9", [c for _, t in self.chosen for c in t["computers"]])

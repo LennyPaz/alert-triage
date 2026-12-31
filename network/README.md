@@ -35,7 +35,7 @@ Every answer is in [`answers/third-test.csv`](../answers/third-test.csv).
 - **Nobody marked most of the others.** A wrong “harmless” among those 437 wouldn’t show.
 - **There are no names.** These recordings are flows, without DNS, TLS or web logs. Two thirds of the other alerts that the agent left open are web traffic, and it couldn’t find out whose.
 - **The owners are from 2026.** The table that says who runs a network is 15 years younger than the traffic.
-- **One lookup was wrong.** `calls` said “not recognised” about the service of every call, although flows don’t have that field. The agent took it as one of its reasons in about 110 cases, and all of those stayed open. That’s how it ran, so it’s still in this version.
+- **One lookup was wrong.** `calls` said “not recognised” about the service of every call, although flows don’t have that field. The agent took it as one of its reasons in about 110 cases, and all of those stayed open. It’s fixed now, and the answers here are from before.
 - **It ran once.** The second test gave the same result three times, but here nobody knows.
 
 ## Run it again

@@ -207,7 +207,8 @@ class Lookups:
             endings[ended(r)] = endings.get(ended(r), 0) + 1
         answer = {"computer": pc, "server": server, "port": port, "calls": len(rows),
                   "first": say_time(times[0]), "last": say_time(times[-1]),
-                  "services_zeek_saw": sorted({r[5] or "not recognised" for r in rows}),
+                  "services_zeek_saw": sorted({r[5] or "not recognised" for r in rows}) if self.has.get("service", True)
+                  else "this kind of recording has no such field",
                   "how_they_ended": endings}
         if gaps:
             usual = median(gaps)

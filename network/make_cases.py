@@ -133,7 +133,8 @@ def write_database(path, flows, alerts, hider, owners):
                      cases.RESOLVERS.get(real)) for real, name in names.items()))
     first, last = min(f.time for f in flows), max(f.time for f in flows)
     db.executemany("insert into info values (?,?)",
-                   [("first", str(first + shift)), ("last", str(last + shift)), ("has_dns", "0"), ("has_ssl", "0"), ("has_http", "0")])
+                   [("first", str(first + shift)), ("last", str(last + shift)), ("has_dns", "0"), ("has_ssl", "0"), ("has_http", "0"),
+                    ("has_service", "0")])
     db.executemany("insert into alarm values (?,?,?,?,?)",
                    [(names[a["computer"]], names[a["destination"]], a["port"], a["score"], cases.pause_of(a)) for a in alerts])
     db.execute("create index alarm_server on alarm (server)")
