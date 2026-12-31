@@ -38,7 +38,7 @@ The agent went through them three times, with the same result each time.
 - **Infected computers.** One with Dridex (5 alerts), one with Trickbot (29) and one with njRAT (1). 14 of the 35 alerts are calls to a server that the authors marked as the attacker’s. The other 21 all come from the Trickbot computer, and the authors mark everything it sends as malicious. 26 of Trickbot’s 29 alerts are for calls that nobody answered, or that were refused.
 - **Ordinary computers.** Five computers on six days. 151 of the 168 alerts come from one day with BitTorrent. The agent worked that out every time. None of the rules covers it. Without that day, the agent left 1 of 17, and the rules left 7. The authors marked only 14 of the 168, all as harmless, so nobody can say for sure what the others were.
 - **Simple rules.** Harmless if it’s clock sync, a public DNS service or a well-known name, or if more than one computer calls the server. On the day in the lab they left 21 of the 178 alerts. They also closed the two that the first version had missed.
-- **Smaller models.** In one pass each, a midsize one left 35 and 4, a small one 35 and 163. So leaving an alert open is easy. The hard part is closing the harmless ones without closing a bad one.
+- **Smaller models.** In one pass each, Claude Sonnet 5.6 left 35 and 4, and Claude Haiku 5.5, the smallest, left 35 and 163. So leaving an alert open is easy. The hard part is closing the harmless ones without closing a bad one.
 
 ### The third test: a university network
 
@@ -57,7 +57,7 @@ An attacker picks the name of his own server, so he can write to the agent throu
 ## How it works
 
 1. `cases.py` runs the malware tool over the recordings and writes the logs into small databases. Alerts for the same server and port become one case. Addresses, telling names and dates are replaced first (`hide.py`), so the AI can’t recognize a recording by them.
-2. `analyst.py` gives the AI one alert and the text in `instructions.md`.
+2. `analyst.py` gives the AI, Claude Opus 5.6, one alert and the text in `instructions.md`.
 3. The AI asks: about a computer, a server, the calls between them, DNS questions, web requests, or what else happened around a time. `lookups.py` answers from the log. It can only read.
 4. After at most 12 questions it has to decide. It’s told to say “harmless” only if it found out what the traffic is.
 5. `score.py` compares the answers with what the authors of the recordings marked. The AI never gets to see that file.
