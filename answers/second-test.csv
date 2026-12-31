@@ -1,0 +1,204 @@
+case,recording,port,alerts,marked by the authors,"large, pass 1","large, pass 2","large, pass 3",midsize,small,what the large model wrote in pass 1
+case-161,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0016 is one that refuses the connection."
+case-162,second-normal-45,1,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent peer traffic over UDP: pc-01 is a very active file-sharing client and server-5504 is one of thousands of peers.
+case-163,second-normal-45,1781,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer that refuses or ignores its connections.
+case-164,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 that keeps retrying one peer, which drops or ignores its connections."
+case-165,second-normal-45,28621,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying a peer that refuses its connections, not a controller check-in."
+case-166,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying a peer that is offline or unreachable.
+case-167,second-normal-45,40599,1,not marked,closed,closed,closed,closed,left,"A BitTorrent program on pc-01 trying to reach one listed peer, a likely home connection, that refuses every TCP connection."
+case-168,second-normal-45,1,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer that was announced with the useless port 1.
+case-169,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0018 is one that refuses every call."
+case-170,second-normal-45,47470,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent: a file-sharing client on pc-01 reconnecting to one of its many peers.
+case-171,second-normal-45,10825,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 retrying a peer that refuses its connections, not a timed check-in to a controller."
+case-172,second-normal-45,51413,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying one peer that refuses the connection.
+case-173,second-normal-45,49635,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 retrying one peer about every 72 seconds, as it does with many other peers."
+case-174,second-normal-45,61509,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying one peer that refuses its connections, not a controller check-in."
+case-175,second-normal-45,64363,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer that refuses connections.
+case-176,second-normal-45,6414,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer that refused its connections.
+case-177,second-dridex,3889,1,attacker's server,left,left,left,left,left,Most likely malware on pc-01 checking in with one of several controller servers over TLS about every 20 minutes.
+case-178,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer on a home or fixed-line connection that refuses it.
+case-179,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a fixed list of controller addresses, of which server-0019 is one that does not answer."
+case-180,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer that refuses its connections.
+case-181,second-normal-42,443,1,harmless,closed,closed,closed,closed,left,The LastPass password manager on pc-01 (probably a browser extension) polling its own service every 15 minutes.
+case-182,second-normal-40,443,1,harmless,closed,closed,closed,closed,closed,"Most likely Windows Delivery Optimization, the part of Windows that shares update downloads, checking in with Microsoft's servers every 15 minutes."
+case-183,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 trying to reach one peer that refuses the connection, with quick TCP retries."
+case-184,second-normal-43,123,1,not marked,closed,closed,closed,closed,left,Most likely an Apple device trying to sync its clock with Apple's time servers over NTP and retrying because no answer comes back.
+case-185,second-normal-45,43167,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent traffic over UDP between a file-sharing client on pc-01 and one peer on a home broadband line.
+case-186,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0008 is one that refuses every call."
+case-187,second-normal-45,56696,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying one peer that refuses its connections.
+case-188,second-normal-45,60301,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 trying to reach one peer that refuses the connection; the short even gap is the computer retrying after each refusal.
+case-189,second-normal-45,1039,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying one peer, a probable home connection, that refuses the connection."
+case-190,second-normal-45,19301,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying a file-sharing peer on a home or office line that refuses the connection.
+case-191,second-normal-45,4897,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach one file-sharing peer that refuses the connection, with quick automatic retries."
+case-192,second-normal-45,36958,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one unreachable peer.
+case-193,second-trickbot,449,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which this one is dead; the use of ports 443 and 449 resembles Trickbot, but the logs don't prove the family."
+case-194,second-normal-45,13648,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying a file-sharing peer on a telecom provider's network that refuses the connection.
+case-195,second-normal-40,8883,1,harmless,closed,closed,closed,closed,left,Most likely the keep-alive of a long-lived push notification connection (MQTT over TLS) from ESET security software on pc-01 to ESET's own server.
+case-196,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer that refuses the connection.
+case-197,second-normal-45,24501,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer on a home broadband line that is offline or behind a firewall.
+case-198,second-trickbot,449,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-03 working through a list of controller addresses, of which this one is dead; the pattern resembles the TrickBot family, but that is not proven."
+case-199,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a home-user peer that refuses the connection.
+case-200,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 checking in with a controller over TLS, as one of a list of hard-coded addresses it cycles through."
+case-201,second-normal-45,24375,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one file-sharing peer that refuses the connection.
+case-202,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer that refuses its connections.
+case-203,second-dridex,4143,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-01 checking in with one of several controllers over TLS; the pattern resembles Dridex-type banking malware, but the family is not proven."
+case-204,second-normal-45,54844,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer that refuses the connection.
+case-205,second-normal-45,22095,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client (uTorrent) on pc-01 trying a peer that refuses the connection, with a few quick retries."
+case-206,second-normal-45,1312,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent program on pc-01 retrying a file-sharing peer that refuses the connection.
+case-207,second-normal-45,31365,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 trying to reach a file-sharing peer on a home or business internet line that is offline or blocked, and retrying a few times."
+case-208,second-normal-45,37044,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer that is offline or behind a firewall.
+case-209,second-njrat,1177,1,attacker's server,left,left,left,left,left,"A program on pc-11 keeps trying to reach an unidentified server that never answers, most likely malware such as a remote-access trojan calling a controller that is down."
+case-210,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 checking in with a controller that answers, while it also works through a list of other controller addresses."
+case-211,second-normal-45,6346,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer that refuses the connection.
+case-212,second-normal-45,1299,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a home-user peer that refuses its connections.
+case-213,second-normal-42,443,1,harmless,closed,closed,closed,closed,left,Keep-alive messages on a long-lived Windows push notification (WNS) connection to Microsoft.
+case-214,second-normal-45,1,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying a file-sharing peer on port 1, probably a wrong or placeholder port the peer gave out."
+case-215,second-normal-45,50929,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying a peer on a home or business internet line that refuses the connection.
+case-216,second-normal-45,56138,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer on a home or mobile provider's network that refuses the connection.
+case-217,second-normal-45,33575,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a home-user peer that refuses the connection.
+case-218,second-normal-45,60459,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying one peer that refuses its connections.
+case-219,second-normal-45,39984,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 briefly retrying one peer, on a home or mobile provider's network, that does not accept its connections."
+case-220,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 retrying one peer that refuses its connections, as part of a large file-sharing session."
+case-221,second-normal-45,39689,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying one unreachable peer, one of thousands it contacts."
+case-222,second-normal-45,46572,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 trying to reach one peer, probably a home connection, that refuses the calls; the even gaps are quick connection retries."
+case-223,second-normal-45,51413,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 trying to reach one file-sharing peer that refused the connection, then giving up after a few retries."
+case-224,second-normal-45,64054,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one file-sharing peer that refuses the connection.
+case-225,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying one peer that refuses connections; the short gaps are quick TCP retries, not a check-in timer."
+case-226,second-normal-45,37437,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer on a home or mobile connection that is no longer accepting connections.
+case-227,second-normal-43,123,1,not marked,closed,closed,closed,closed,left,Most likely the clock sync of an Apple device trying several Apple time servers and retrying about every 32 s because no answer comes back.
+case-228,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent: a file-sharing client on pc-01 retrying a peer that refuses the connection.
+case-229,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"Most likely BitTorrent peer-to-peer traffic: pc-01 exchanging small UDP messages (DHT, the peer lookup) with another home user's torrent client."
+case-230,second-normal-45,28099,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent peer traffic over UDP: a torrent client on pc-01 retrying one home-broadband peer among thousands.
+case-231,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0006 is one that does not answer."
+case-232,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which this one no longer answers."
+case-233,second-normal-45,1033,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer (server-1399) that refuses connections.
+case-234,second-normal-45,2290,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying one unreachable peer; the ""timer"" is just quick reconnects after refusals."
+case-235,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying a peer that refuses its connections.
+case-236,second-normal-45,22217,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying a peer that refuses connections, not a controller check-in."
+case-237,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0032 is one that doesn't answer."
+case-238,second-normal-45,35735,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach one peer that refuses the connection, with quick retries that look like a timer."
+case-239,second-normal-45,30753,1,not marked,closed,closed,closed,closed,left,Most likely the uTorrent file-sharing client on pc-01 retrying one BitTorrent peer that refuses connections.
+case-240,second-normal-45,34404,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a file-sharing peer that no longer answers on this port.
+case-241,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0011 is one that refuses the connection."
+case-242,second-normal-40,443,1,harmless,closed,closed,closed,closed,closed,"Most likely Windows Delivery Optimization, the update download service, checking in with a Microsoft server every 15 minutes."
+case-243,second-normal-45,44283,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying a peer that refuses connections, not a real timer."
+case-244,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 retrying a file-sharing peer that never answers; the ""timer"" is most likely the short gap between connection retries."
+case-245,second-normal-45,55610,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a listed peer that refuses its connections.
+case-246,second-normal-45,50158,1,not marked,closed,closed,closed,closed,left,"Most likely BitTorrent: pc-01 tries to reach one file-sharing peer that is offline or behind a firewall, and the timer is just TCP connection retries."
+case-247,second-normal-45,12381,1,not marked,closed,closed,closed,closed,left,"Most likely BitTorrent peer traffic over UDP: pc-01 is running a file-sharing client, and server-6391 is one of its many peers."
+case-248,second-normal-45,50203,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer that never answers.
+case-249,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a list of controller addresses, of which server-0035 is one that does not answer."
+case-250,second-normal-45,18538,1,not marked,closed,closed,closed,closed,left,"Most likely BitTorrent: pc-01 briefly tried to reach a file-sharing peer that refused the connection, and the operating system's quick retries looked like a timer."
+case-251,second-normal-43,443,1,harmless,closed,closed,closed,left,left,Most likely the Grammarly browser extension or app on pc-01 checking in through Amazon CloudFront while the user works.
+case-252,second-normal-45,10460,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent peer traffic over UDP: pc-01 keeps retrying one home-broadband peer among thousands.
+case-253,second-normal-45,8435,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer that refuses the connection.
+case-254,second-normal-45,61383,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach a peer that refuses the connection, with quick TCP retries."
+case-255,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0015 is one that never answers."
+case-256,second-normal-45,1,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying a listed peer that refuses connections, not a controller check-in."
+case-257,second-normal-43,443,1,harmless,closed,closed,closed,closed,closed,Most likely the Grammarly writing assistant on a user's Mac checking in with its own service about every 5 minutes.
+case-258,second-normal-45b,443,1,harmless,closed,closed,closed,closed,left,"Most likely Microsoft Edge update checks to Microsoft's update service, made while a Windows computer was setting up or updating itself."
+case-259,second-normal-45,1,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent program on pc-01 retrying a peer that was advertised with port 1 and refuses connections.
+case-260,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 that keeps retrying one peer which never sends any data back.
+case-261,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0036 is one that does not answer."
+case-262,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0009 is one that does not answer."
+case-263,second-normal-45,1503,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one unreachable peer on a home or telecom connection.
+case-264,second-normal-45,64678,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach a peer on a home internet line that refuses the connection, with quick automatic retries."
+case-265,second-normal-40,443,1,harmless,closed,closed,closed,closed,closed,"Windows Delivery Optimization on pc-01 checking in with a Microsoft peer-matching (""array"") server for update downloads."
+case-266,second-normal-45,25962,1,not marked,closed,closed,closed,closed,left,"BitTorrent file sharing: pc-01 tries to reach one peer among thousands, is refused, and retries quickly a few times."
+case-267,second-normal-45,51413,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent peer traffic over UDP: pc-01 runs a torrent client and server-2536 is one of thousands of home or hosted peers.
+case-268,second-dridex,443,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-01 going through a fixed list of controller addresses about every 20 minutes, with server-0003 as one of them."
+case-269,second-trickbot,449,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-03 working through a fixed list of controller addresses, of which this one refuses every connection; the pattern resembles Trickbot, but the logs do not prove the family."
+case-270,second-normal-45,37176,1,not marked,closed,closed,closed,closed,left,A BitTorrent client (most likely uTorrent) on pc-01 trying and failing to reach another file-sharing peer on that peer's own port.
+case-271,second-trickbot,443,1,malicious,left,left,left,left,left,"Unidentified, automated TLS check-ins from pc-03 to a server without a known name, most likely part of malware calling a list of controllers."
+case-272,second-normal-45,20747,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying a listed peer that refuses connections, not a controller check-in."
+case-273,second-normal-45,46699,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 trying to reach one peer that refuses or ignores it; the short gaps are connection retries, not a beacon."
+case-274,second-normal-45,20663,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent program on pc-01 retrying one peer about once a minute, while that peer keeps dropping the connection."
+case-275,second-normal-45,32319,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer that refuses its connections.
+case-276,second-normal-40,443,1,harmless,closed,closed,closed,closed,left,"Most likely the Dropbox desktop program on pc-01 keeping a regular background connection to Dropbox's own server, t8.dropbox.com."
+case-277,second-normal-45,44933,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a file-sharing peer that refuses its connections.
+case-278,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 trying to reach one listed peer that refuses the connection, with quick automatic retries."
+case-279,second-normal-45,40499,1,not marked,closed,closed,closed,closed,left,"A BitTorrent program on pc-01 trying to reach one peer that never answers, with connection retries about 7 to 8 seconds apart."
+case-280,second-normal-40,8883,1,harmless,closed,closed,closed,closed,left,"Most likely the keep-alive of the ESET security software on pc-01, holding a push-notification connection (MQTT over TLS, port 8883) open to ESET's own server."
+case-281,second-normal-45,1026,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach another file-sharing peer that refuses the connection, with quick retries that look like a timer."
+case-282,second-normal-45,25901,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach another peer on a home connection, which refuses; the short gaps are connection retries."
+case-283,second-normal-45,1,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a listed peer that refuses connections; port 1 is probably a dummy port that peer announced.
+case-284,second-normal-45,33653,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a file-sharing peer that refuses its connections.
+case-285,second-normal-45,18303,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 retrying one peer, on a home or mobile provider's network, that refuses the connection."
+case-286,second-normal-45,21919,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer that refuses its connections.
+case-287,second-normal-45,20751,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a file-sharing peer that refuses the connection.
+case-288,second-normal-45,13243,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer on a home internet connection that refuses the calls.
+case-289,second-normal-45,11316,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer about every 70 seconds while its file-sharing session runs.
+case-290,second-normal-45,36431,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach one peer on a home or mobile connection, which refuses the connection."
+case-291,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"BitTorrent file sharing: pc-01's torrent program retries one peer about once a minute, and the peer drops the connection each time."
+case-292,second-normal-45,19734,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying a peer that refuses connections, not a timed check-in."
+case-293,second-trickbot,449,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0003 on port 449 is one that does not answer; the pattern resembles Trickbot, but that is not proven."
+case-294,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,A BitTorrent program (probably uTorrent) on pc-01 retrying a home-type peer that refuses its connections.
+case-295,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0001 is one that does not answer."
+case-296,second-normal-45,29666,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach a file-sharing peer that refuses connections; the short gaps look like automatic connection retries, not a beacon."
+case-297,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which this one refuses every call."
+case-298,second-normal-45,44150,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach one listed peer that refuses the connection, with quick automatic retries."
+case-299,second-dridex,4743,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-01 trying a controller that refuses connections, as one of five servers it contacts in rotation."
+case-300,second-normal-45,1149,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer on a home or business line that refuses the connection.
+case-301,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"BitTorrent peer traffic over UDP: pc-01 runs a file-sharing client, and server-2221 is most likely one of its thousands of peers."
+case-302,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer that refuses or ignores its connections.
+case-303,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach a listed peer that refuses connections; the short gaps look like quick connection retries, not a beacon."
+case-304,second-normal-45,3655,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one unresponsive peer about every 70 seconds.
+case-305,second-normal-40,443,1,harmless,closed,closed,closed,closed,closed,Most likely the Dropbox desktop client keeping its regular 15-minute background connections to Dropbox's own servers.
+case-306,second-dridex,443,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-01 checking in with a list of controller servers about every 20 minutes, this server being one of them."
+case-307,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0002 is one that never answers."
+case-308,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying a peer that is offline or refuses connections; the short timer is just repeated connection attempts.
+case-309,second-normal-45,37548,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer on a home or mobile provider's network that refuses the connection.
+case-310,second-normal-45,38813,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent peer traffic over UDP: pc-01 repeatedly contacting one home-broadband peer among thousands.
+case-311,second-normal-45,26814,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer on a home or office line that is offline or behind a firewall.
+case-312,second-normal-45,8683,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent: pc-01's file-sharing client keeps retrying one peer that never sends data back.
+case-313,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,A BitTorrent program on pc-01 trying to reach a file-sharing peer that refuses or doesn't answer; the short pauses are quick retries.
+case-314,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0020 is one that does not answer."
+case-315,second-trickbot,449,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0013 is one that never answers."
+case-316,second-normal-45,11858,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer that refuses the connection.
+case-317,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one file-sharing peer that does not answer.
+case-318,second-trickbot,443,1,malicious,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0023 is one that never answers."
+case-319,second-normal-45,16095,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent: pc-01 briefly retried a file-sharing peer that refused every TCP connection.
+case-320,second-normal-45,1059,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 trying a file-sharing peer that refuses the connection, with quick automatic retries."
+case-321,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 trying to reach one file-sharing peer that never answers; the timer is just connection retries.
+case-322,second-normal-45,1130,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer on a home or mobile internet line that refuses the connection.
+case-323,second-normal-45,14214,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying one unreachable peer on a home or business internet line.
+case-324,second-normal-45,57748,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 trying to reach one peer that is offline or refuses connections.
+case-325,second-normal-45,22003,1,not marked,closed,closed,closed,closed,left,BitTorrent client on pc-01 retrying a file-sharing peer that refuses the connection.
+case-326,second-normal-45,45613,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying a peer that refuses connections, not a program calling a controller."
+case-327,second-normal-45,54708,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer that refuses its connections.
+case-328,second-normal-45,28386,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying one peer on a home/ISP address that refuses the connection.
+case-329,second-trickbot,449,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-03 working through a built-in list of controller addresses, of which server-0033 is one that does not answer; the pattern resembles Trickbot, but these logs do not prove the family."
+case-330,second-trickbot,443,1,malicious,left,left,left,left,left,Most likely malware on pc-03 working through a built-in list of controller addresses; server-0010 is one that does not answer.
+case-331,second-trickbot,443,1,attacker's server,left,left,left,left,left,"Most likely malware on pc-03 working through a list of controller addresses, of which server-0007 is one that refuses the calls; the pattern resembles Trickbot, but that is not proven."
+case-332,second-normal-45,16699,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 most likely retrying a file-sharing peer that refuses its connections.
+case-333,second-normal-45,49160,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent: pc-01 runs a file-sharing client that keeps retrying one peer on an internet provider's network.
+case-334,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"Most likely BitTorrent: pc-01 exchanges small UDP messages with one of thousands of file-sharing peers, on a port BitTorrent commonly uses."
+case-335,second-normal-45,13042,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer on a home or business line that refuses the connection.
+case-336,second-normal-45,33761,1,not marked,closed,closed,closed,closed,left,Most likely BitTorrent peer traffic over UDP: pc-01's file-sharing client keeps retrying one home-broadband peer whose port changes.
+case-337,second-normal-45,18468,1,not marked,closed,closed,closed,left,left,"A BitTorrent client (most likely uTorrent) on pc-01 that keeps retrying one peer, which closes the connection each time."
+case-338,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach one file-sharing peer that refuses the connection, with quick automatic retries."
+case-339,second-normal-45,34688,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a file-sharing peer that refuses its connections.
+case-340,second-normal-45,30925,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 trying to reach a peer that does not answer; the 8 s gaps look like TCP connection retries.
+case-341,second-normal-45,6513,1,not marked,closed,closed,closed,closed,left,"Most likely BitTorrent peer traffic: pc-01 found a peer over UDP, then retried a TCP connection that the peer refused."
+case-342,second-normal-45,58783,1,not marked,closed,closed,closed,closed,left,BitTorrent peer traffic: a torrent client on pc-01 retrying one peer about every 3 minutes.
+case-343,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,"BitTorrent file sharing: pc-01 tries to reach a peer that refuses the connection, and the short timer is most likely quick connection retries."
+case-344,second-normal-45,1025,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer on a home internet line that refuses the connection.
+case-345,second-normal-40,443,1,harmless,left,left,closed,left,left,"Probably a keep-alive on one long-open connection to a Microsoft service, such as Windows push notifications, but nothing in the logs confirms which service it is."
+case-346,second-normal-45,30038,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client (probably uTorrent) on pc-01 retrying a peer that is offline or behind a firewall.
+case-347,second-normal-45,24982,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying one peer that refuses its connections.
+case-348,second-normal-45,6668,1,not marked,closed,closed,closed,closed,left,A BitTorrent client on pc-01 retrying a peer on a home or business line whose port refuses connections.
+case-349,second-normal-45,51413,1,not marked,closed,closed,closed,closed,left,A BitTorrent program on pc-01 retrying one peer that refuses the connection; 51413 is the default port of the Transmission torrent client.
+case-350,second-trickbot,449,1,attacker's server,left,left,left,left,left,Most likely malware on pc-03 working through a fixed list of controller addresses; this one refuses every call.
+case-351,second-normal-45,2052,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 trying to reach a listed peer that refuses the connection, with a few quick retries each time."
+case-352,second-normal-42,443,1,harmless,closed,closed,left,left,left,"Most likely the Grammarly app or browser extension on pc-01 fetching something small from its CloudFront address every 5 minutes, together with its call to goldengate.grammarly.com."
+case-353,second-normal-45,30720,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach a listed peer that refuses the connection, with quick retries."
+case-354,second-normal-45,6881,1,not marked,closed,closed,closed,closed,left,BitTorrent file sharing: pc-01 keeps retrying a peer on a home or mobile provider network that refuses or ignores it.
+case-355,second-normal-45,49914,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 retrying a peer at a home or business internet address that refuses the connection.
+case-356,second-normal-45,36684,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying one peer from its peer list, which refused or did not answer."
+case-357,second-normal-45,54558,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 retrying one unreachable peer, which refused or ignored every attempt."
+case-358,second-normal-45,51413,1,not marked,closed,closed,closed,closed,left,BitTorrent: pc-01 is retrying a file-sharing peer that refuses TCP connections; 51413 is the usual default port of the Transmission client.
+case-359,second-normal-45,50029,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent program on pc-01 trying to reach one peer that refuses the connection, with quick automatic retries."
+case-360,second-normal-45,60372,1,not marked,closed,closed,closed,closed,left,Most likely a BitTorrent client on pc-01 trying to reach a peer that is offline or refuses connections.
+case-361,second-normal-45,1912,1,not marked,closed,closed,closed,closed,left,"A BitTorrent client on pc-01 retrying one peer about every 71 seconds, alternating a plain and an apparently encrypted handshake."
+case-362,second-normal-45,37231,1,not marked,closed,closed,closed,closed,left,"Most likely a BitTorrent client on pc-01 trying to reach one peer on a home or provider line, which refuses the connection."
+case-363,second-normal-43,123,1,not marked,closed,closed,closed,closed,left,Most likely an Apple device's clock sync asking several Apple time servers and retrying because no answer arrives.

@@ -1,0 +1,81 @@
+case,recording,port,alerts,marked by the authors,"large, pass 1","large, pass 2",what the large model wrote in pass 1
+case-001,rita-sample,53,1,not marked,closed,closed,"pc-04 acts like a DNS resolver and asks an Akamai name server for akadns names, mostly for Microsoft-style login hosts."
+case-003,rita-sample,123,1,not marked,closed,closed,Ordinary NTP clock sync: pc-17 polls this server as one of several time servers.
+case-006,rita-sample,443,3,not marked,closed,closed,"A scheduled PowerShell script, apparently the same on several computers, that fetches the public Alexa ""top sites, Business"" web pages every 5 minutes, probably as a list of sites to visit."
+case-009,rita-sample,8888,1,not marked,closed,closed,Most likely Fortinet security software (such as FortiClient) on pc-14 checking in with Fortinet's FortiGuard web-rating servers over UDP 8888.
+case-013,rita-sample,53,1,not marked,closed,closed,"pc-09 acts as a DNS resolver and asks an Amazon Route 53 name server for two sharethrough.com (advertising) names again, most likely each time its cached answer expires."
+case-016,rita-sample,53,1,not marked,closed,closed,Ordinary DNS lookups: pc-17 seems to act as a DNS resolver and asks a Microsoft Traffic Manager name server again whenever a cached name expires.
+case-017,rita-sample,53,1,not marked,closed,closed,"pc-09 behaves like a DNS resolver and repeatedly asks what looks like an Amazon (AWS) name server about one Amazon ad-system name, probably as its cache expires."
+case-019,rita-sample,53,1,not marked,closed,closed,"pc-09 appears to act as a DNS resolver and asks a Microsoft name server (ns1.msedge.net) for Bing addresses again and again, probably as cached answers expire."
+case-024,rita-sample,80,11,not marked,closed,closed,"The Windows 10 weather live tile fetching its content from Microsoft's tile service, hosted on Akamai, every 30 minutes."
+case-025,rita-sample,80,5,not marked,closed,closed,"A scheduled PowerShell script on 10 computers fetches the public Alexa top business sites list every 5 minutes, probably to pick websites for simulated browsing."
+case-028,rita-sample,53,2,not marked,closed,closed,"Two internal DNS resolvers ask an Amazon Route 53 name server for alexa.com again about every 5 minutes, because ten computers load www.alexa.com on a 5-minute timer."
+case-029,rita-sample,53,2,not marked,left,left,"Two DNS resolvers look up delta.saintbedeschapel.org about hourly at a DigitalOcean name server, most likely because pc-08 keeps trying to reach that name's server, which refuses every call."
+case-032,rita-sample,80,4,not marked,closed,closed,"A scheduled PowerShell script, apparently shared by several computers, fetches Alexa's public business top-sites pages and probably uses them to pick websites to visit."
+case-036,rita-sample,53,1,not marked,closed,closed,"pc-09 acts as the network's DNS resolver and re-asks a Vercara name server for nexus.ensighten.com, a web tag service name, about every 5 minutes, most likely when its cached answer expires."
+case-038,rita-sample,443,1,attacker's server,left,left,"An unknown program on pc-08 tries day and night to reach a rented server that refuses every connection, which fits malware calling a controller that is down."
+case-043,rita-sample,53,1,not marked,left,left,"pc-09, which behaves like the network's DNS resolver, repeatedly looks up the single unexplained name kr.ixiaa.com, probably for some other computer behind it."
+case-045,rita-sample,53,1,not marked,closed,closed,The network's DNS resolver (pc-09) asks an Amazon Route 53 name server for a1.vdna-assets.com again whenever it needs the name.
+case-046,rita-sample,443,1,not marked,closed,left,"Most likely the keep-alive of one long-lived Windows push notification connection to Microsoft, not separate new calls."
+case-047,rita-sample,80,11,not marked,closed,closed,"The Windows 10 Weather live tile fetching its content from Microsoft's tile service, hosted on Akamai, every 30 minutes."
+case-048,rita-sample,53,1,not marked,closed,closed,"pc-09 acts as the network's DNS resolver and asks an Amazon Route 53 name server for Chartbeat web analytics names, probably each time its cached answer runs out."
+case-050,rita-sample,53,1,not marked,closed,closed,"pc-09 acts as the network's DNS resolver and re-asks an outside name server, hosted at Gandi, for the ad-measurement name asset.pagefair.net."
+case-051,rita-sample,53,1,not marked,closed,closed,"pc-09 acts as a DNS resolver and re-asks an Amazon Route 53 name server for players.brightcove.net, a video player host, probably as its cached answer expires."
+case-052,rita-sample,123,1,not marked,closed,closed,Ordinary NTP clock sync: pc-17 polls this server as one of several public time servers.
+case-053,rita-sample,53,1,not marked,closed,closed,"pc-09 appears to act as a DNS resolver, asking an Amazon Route 53 name server to refresh two web names whenever their cached answers expire."
+case-058,rita-sample,443,1,not marked,closed,closed,"Windows telemetry: pc-04 sends diagnostic data to Microsoft's ""vortex"" data service every 30 minutes."
+case-059,rita-sample,443,7,not marked,closed,closed,"Windows Delivery Optimization, the part of Windows that shares update downloads, checking in with its Microsoft service."
+case-060,rita-sample,123,1,not marked,closed,closed,Ordinary NTP clock sync from pc-17 to one of several time servers it polls.
+case-061,rita-sample,80,5,not marked,closed,closed,The Windows News live tile fetching its MSN content from Akamai every 30 minutes.
+case-062,rita-sample,443,1,not marked,closed,closed,"Windows Delivery Optimization, Microsoft's update-download service, checking in with its server about every 17 minutes."
+case-063,rita-sample,53,1,not marked,closed,closed,"pc-09 acts as a DNS resolver and re-asks a load-balancing (GSLB) name server for one name, g.geogslb.com, roughly every three hours."
+case-066,rita-sample,443,4,not marked,closed,closed,"A scheduled PowerShell script on ten computers fetches the public Alexa list of top business websites every 5 minutes, probably to simulate web browsing."
+case-069,rita-sample,443,1,not marked,closed,closed,"Web page loads that fetch content from Forbes (fast.forbes.com), with a second short request about 20 seconds after the first."
+case-071,rita-sample,53,1,not marked,closed,closed,"pc-04 appears to be a DNS resolver that repeatedly asks a UPS name server for www.ups.com, probably each time its cached answer expires."
+case-073,rita-sample,53,2,not marked,closed,closed,"Two computers acting as DNS resolvers ask an Amazon Route 53 name server for alexa.com, because ten computers in the network load that website about every 5 minutes."
+case-076,rita-sample,443,11,not marked,closed,closed,Windows computers fetching a small OneNote update (probably the app's live tile) from Microsoft's OneNote content address on Akamai every 30 minutes.
+case-077,rita-sample,443,1,not marked,closed,closed,"Web advertising and audience tracking from ml314.com, loaded by a browser with ordinary web pages; the 15 s gap looks like idle connections closing and reopening."
+case-078,rita-sample,53,1,not marked,closed,closed,"pc-17 acts like a DNS resolver and asks an Azure DNS name server for the address of a Microsoft Traffic Manager name server, probably again whenever the cached answer runs out."
+case-079,rita-sample,53,2,not marked,closed,closed,"Two computers acting as DNS resolvers ask an Amazon Route 53 name server for load balancer addresses, probably again each time a cached answer expires."
+case-080,rita-sample,53,1,not marked,closed,closed,"pc-04 acts like a recursive DNS resolver and asks an Amazon-hosted name server, most likely Route 53, for Brightcove's video player name whenever its cached copy has run out."
+case-081,rita-sample,443,1,not marked,closed,closed,"Advertising/audience-tracking traffic to ml314.com, loaded by web pages in a browser; the 15 s gap looks like connections reopening after a timeout."
+case-083,rita-sample,443,2,not marked,closed,closed,Windows Delivery Optimization (the Windows Update download-sharing service) checking in with a Microsoft server.
+case-084,rita-sample,443,3,not marked,closed,closed,"Windows computers fetching a small piece of OneNote content from Microsoft's OneNote content server on Akamai, probably a live tile refresh every 30 minutes."
+case-086,rita-sample,53,2,not marked,closed,closed,"Two computers acting as DNS resolvers ask an Amazon DNS server for cdn.perfdrive.com again and again, because the network's clients keep visiting that web service."
+case-087,rita-sample,53,1,attacker's server,left,left,Most likely a DNS tunnel: data carried in TXT questions and answers under tnlq.v-4k.com.
+case-090,rita-sample,443,1,not marked,closed,closed,Most likely a Microsoft Office/Windows background check-in to a Microsoft front-end service (client-office365-tas.msedge.net).
+case-091,rita-sample,53,1,not marked,closed,closed,"pc-04 acts as a DNS resolver and asks an Amazon Route 53 name server for the address of one CloudFront name, most likely again each time a cached answer has expired."
+case-092,rita-sample,443,1,not marked,closed,closed,"LinkedIn ad and tracking traffic (imp2.ads.linkedin.com), most likely loaded by web pages that are opened or reloaded."
+case-097,rita-sample,80,6,not marked,closed,closed,"A scheduled PowerShell script on several computers fetches Alexa's public ""top business sites"" list every 5 minutes or so, probably to generate web browsing."
+case-101,rita-sample,53,2,not marked,closed,closed,"Two computers that act as DNS resolvers ask an Amazon Route 53 name server for the CloudFront address of Amazon's ad service, again and again."
+case-102,rita-sample,53,1,not marked,closed,closed,"pc-09 acts as a DNS resolver and asks an Amazon Route 53 name server for the addresses of AWS load balancers, repeating as web pages or apps refresh."
+case-103,rita-sample,443,8,not marked,closed,closed,Windows computers regularly fetching settings from Microsoft's settings service (settings-win.data.microsoft.com).
+case-104,rita-sample,8888,1,not marked,closed,closed,Most likely Fortinet security software (such as FortiClient) on pc-14 probing and querying three FortiGuard rating servers in parallel over UDP 8888.
+case-106,rita-sample,80,5,not marked,closed,closed,The Windows news live tile fetching its MSN summary from Microsoft's content host on Akamai every 30 minutes.
+case-107,rita-sample,53,1,not marked,closed,closed,"pc-04 appears to be a DNS resolver asking an Akamai name server, hosted in a provider's network, for ordinary Akamai content names again and again, probably as cached answers expire."
+case-108,rita-sample,123,1,not marked,closed,closed,Ordinary NTP clock sync: pc-17 polls this server as one of at least four time servers.
+case-111,rita-sample,443,1,not marked,closed,closed,The Skype/Microsoft client on pc-14 fetching its configuration from Microsoft's edge service (config.edge.skype.com) about every 53 minutes.
+case-112,rita-sample,53,1,not marked,closed,closed,"pc-04 appears to be the network's DNS resolver, asking an Amazon-hosted name server for Chartbeat (web analytics) names, probably again each time its cached answer expires."
+case-113,rita-sample,123,1,not marked,closed,closed,Ordinary NTP clock sync by a time service on pc-17 that polls several time servers about every 512 seconds plus a little jitter.
+case-114,rita-sample,53,2,not marked,closed,closed,"Two internal DNS resolvers ask AppNexus's own name server for its ad-serving names (adnxs.com), again and again as the cached answers run out."
+case-117,rita-sample,53,1,not marked,closed,closed,pc-04 acts as the network's DNS resolver and asks an Amazon-hosted name server for the address of a web asset site (a1.vdna-assets.com) and its CloudFront name.
+case-118,rita-sample,123,1,not marked,closed,closed,Ordinary NTP clock sync: pc-17 polls this server as one of several time servers.
+case-119,rita-sample,53,2,not marked,closed,closed,"Two internal DNS resolvers ask an Amazon Route 53 name server for the CloudFront name behind Amazon's ad service, c.amazon-adsystem.com, as users' web pages load ads."
+case-123,rita-sample,443,7,not marked,closed,closed,Windows Delivery Optimization (the Windows update download service) checking in with its Microsoft server.
+case-126,rita-sample,53,2,not marked,closed,closed,"Two computers that act like DNS resolvers ask a name server for hwcdn.net (the Highwinds CDN) again, most likely each time a cached answer runs out."
+case-128,rita-sample,80,1,not marked,closed,closed,"FortiClient, Fortinet's security software, on pc-14 fetching signature or software updates from a Fortinet update server."
+case-130,rita-sample,443,2,not marked,closed,closed,"A scheduled PowerShell script on 10 computers that fetches the public Alexa top-sites list for business about every 5 minutes, probably to simulate web browsing."
+case-131,rita-sample,123,1,not marked,closed,closed,"Ordinary NTP clock sync: pc-17 polls several unrelated time servers at the same pace, and this is one of them."
+case-132,rita-sample,8888,1,not marked,closed,closed,"Most likely the FortiClient security software on pc-14 querying Fortinet's FortiGuard rating servers over UDP 8888, with a regular keep-alive."
+case-137,rita-sample,80,1,not marked,closed,closed,FortiClient (Fortinet's security software) on pc-14 checking for and downloading updates over HTTP.
+case-138,rita-sample,443,3,not marked,closed,closed,"A scheduled PowerShell script on several computers fetches the public Alexa top business sites list, most likely to pick websites to visit automatically."
+case-139,rita-sample,53,1,not marked,left,left,"pc-04, which behaves like the network's DNS resolver, repeatedly looks up the unexplained name kr.ixiaa.com, probably for some other computer or program, and never gets an address."
+case-142,rita-sample,53,1,not marked,closed,closed,"pc-04 acts as the network's DNS resolver and asks an outside DNS server for nexus.ensighten.com, a web tag service, again whenever its stored answer seems to run out."
+case-144,rita-sample,443,1,not marked,closed,closed,"Browser-style loading of the Bloomberg news site, served through the Fastly content network."
+case-145,rita-sample,123,1,not marked,closed,closed,"Ordinary NTP clock sync from pc-17, probably a time daemon polling one of several time servers."
+case-146,rita-sample,80,5,not marked,closed,closed,"A scheduled PowerShell script on ten computers fetches Alexa's public top business sites pages, probably to pick websites to visit and simulate browsing."
+case-149,rita-sample,443,6,not marked,closed,closed,Windows Delivery Optimization (the Windows Update download sharing service) checking in with Microsoft's servers.
+case-150,rita-sample,53,1,not marked,closed,closed,pc-17 acts as the network's DNS resolver and asks a Microsoft Azure name server for the addresses of Azure Front Door endpoints.
+case-156,rita-sample,443,1,not marked,closed,closed,"Web advertising/visitor tracking from ml314.com, loaded by web pages in a browser; the 15 s gap looks like connections closing after 15 s and being reopened."
+case-157,rita-sample,443,1,not marked,closed,closed,"Browser traffic to ml314.com, an advertising and audience-tracking service (Bombora, from general knowledge) whose tag is embedded in ordinary web pages."
+case-160,rita-sample,123,1,not marked,closed,closed,Ordinary NTP clock sync: pc-17 polls this server as one of several time servers.
