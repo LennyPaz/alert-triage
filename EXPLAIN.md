@@ -4,7 +4,7 @@
 
 1. **Fetch.** `fetch.py` downloads every recording from its public GitHub address at a fixed commit. It compares the SHA-256 of each file with the one in `sources.json`. A file that doesn't match is thrown away.
 2. **Alerts.** `cases.py` runs `beacons.py` over the connection log of each recording. Every group (computer, server, port) with 75 points or more is an alert.
-3. **Cases.** Alerts for the same server and port in the same recording become one case. In the first test, 258 alerts become 160 cases.
+3. **Cases.** Alerts for the same server and port in the same recording become one case. In the first test, 216 alerts become 118 cases.
 4. **Truth.** For each case, `cases.py` checks the documentation (`documented.json`) and the labels the authors put on each connection. The result is real, bad, benign or unnamed. It goes into `build/truth/`. No part of the agent reads that folder.
 5. **Hiding.** `hide.py` replaces every address, the labs' own names and all dates before the logs go into SQLite files in `build/`. So a look-up only ever returns the replaced values. The rhythm of the traffic could still give a recording away.
 6. **Look-ups.** `lookups.py` answers six questions from those files: about a computer, about a server, the calls between them, DNS questions, web requests, and what else happened around a time. Every answer is small, says what it left out, and says so when a log doesn't exist.
