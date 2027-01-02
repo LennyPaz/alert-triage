@@ -7,7 +7,7 @@ One row for each case, with the answer of every model in every pass. “closed�
 | [first-test.csv](first-test.csv) | The first version on 11 recordings: 118 cases, 216 alerts |
 | [lab-day-second-version.csv](lab-day-second-version.csv) | The second version on one of those 11, the day in the lab: 80 cases, 178 alerts |
 | [second-test.csv](second-test.csv) | The second version on nine new recordings: 203 alerts, each a case of its own |
-| [third-test.csv](third-test.csv) | The second version on five recordings of a university network: 390 cases, 590 alerts, and how sure it was |
+| [third-test.csv](third-test.csv) | The second version on five recordings of a Czech university’s network: 390 cases, 590 alerts, and how sure it was |
 
 A pass is one time through all of them. The models go by their size here: large, midsize, small and largest. Their names stand in that order in the price list of [`analyst.py`](../analyst.py).
 

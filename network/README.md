@@ -1,6 +1,6 @@
 # A whole network
 
-The first two tests used recordings of one or a few computers. Here, the agent sorts alerts from a university network with 359 to 416 computers. The recordings are part of [CTU-13](https://www.stratosphereips.org/datasets-ctu13) from 2011. The Stratosphere Laboratory infected one computer in that network on purpose, or ten in one of the recordings, and marked every flow. Their paper is García and others, “An empirical comparison of botnet detection methods”, Computers & Security, 2014.
+The first two tests used recordings of one or a few computers. Here, the agent sorts alerts from a Czech university’s network with 359 to 416 computers. The recordings are part of [CTU-13](https://www.stratosphereips.org/datasets-ctu13) from 2011. The Stratosphere Laboratory infected one computer in that network on purpose, or ten in one of the recordings, and marked every flow. Their paper is García and others, “An empirical comparison of botnet detection methods”, Computers & Security, 2014.
 
 ## The rules, set before the first answer
 

@@ -24,10 +24,10 @@ I tested the second version on two sets of recordings that I hadn’t used for t
 |---|---:|---:|---:|
 | **From infected computers.** All should stay open. | | | |
 | Nine small recordings | 35 | 35 | 35 |
-| A university network | 119 | 119 | 33 |
+| A Czech university’s network | 119 | 119 | 33 |
 | **From all others.** Most are probably harmless. | | | |
 | Nine small recordings | 168 | 1 | 158 |
-| A university network | 471 | 141 | 150 |
+| A Czech university’s network | 471 | 141 | 150 |
 
 For most of the others, nobody has marked what they really were. Of the 48 that are known to be harmless, the agent closed 33.
 
@@ -40,7 +40,7 @@ The agent went through them three times, with the same result each time.
 - **Simple rules.** Harmless if it’s clock sync, a public DNS service or a well-known name, or if more than one computer calls the server. On the day in the lab they left 21 of the 178 alerts. They also closed the two that the first version had missed.
 - **Smaller models.** In one pass each, Claude Sonnet 5.6 left 35 and 4, and Claude Haiku 5.5, the smallest, left 35 and 163. So leaving an alert open is easy. The hard part is closing the harmless ones without closing a bad one.
 
-### The third test: a university network
+### The third test: a Czech university’s network
 
 Five recordings with 359 to 416 computers each, 52 hours together. In four of them one computer was infected, and in the fifth, ten were. The malware tool raised 2,137 alerts there, and the agent looked at 590 of them. For all 2,137, about 650 would stay open, which is 13 an hour instead of 41. **[The rules, the numbers by recording and what to keep in mind are in `network`](network).**
 
